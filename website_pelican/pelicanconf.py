@@ -4,6 +4,7 @@ SITEURL = "https://lmanoilescu.github.io/Morris_and_Me"
 
 DELETE_OUTPUT_DIRECTORY = True
 PATH = "content"
+STATIC_PATHS = ['images']
 
 TIMEZONE = 'America/Toronto'
 
@@ -19,11 +20,11 @@ AUTHOR_FEED_RSS = None
 # Menu
 DISPLAY_CATEGORIES_ON_MENU = False
 MENUITEMS = (
-    ('Home', '/'),
-    ('Content Analysis', '/content_analysis'),
-    ('Process Notes', '/process_notes'),
-    ('Further Readings', '/further_readings'),
-    ('Unessay', '/unessay'),
+    ('Home', 'https://lmanoilescu.github.io/Morris_and_Me'),
+    ('Content Analysis', 'https://lmanoilescu.github.io/Morris_and_Me/content_analysis'),
+    ('Process Notes', 'https://lmanoilescu.github.io/Morris_and_Me/process_notes'),
+    ('Further Readings', 'https://lmanoilescu.github.io/Morris_and_Me/further_readings'),
+    ('Unessay', 'https://lmanoilescu.github.io/Morris_and_Me/unessay'),
 )
 
 # Blogroll
