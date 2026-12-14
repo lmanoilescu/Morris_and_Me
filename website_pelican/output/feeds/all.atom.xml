@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Morris and Me</title><link href="https://lmanoilescu.github.io/Morris_and_Me/" rel="alternate"/><link href="https://lmanoilescu.github.io/Morris_and_Me/feeds/all.atom.xml" rel="self"/><id>https://lmanoilescu.github.io/Morris_and_Me/</id><updated>2026-12-14T14:25:00-05:00</updated><entry><title>Content Analysis</title><link href="https://lmanoilescu.github.io/Morris_and_Me/content_analysis" rel="alternate"/><published>2026-12-14T14:25:00-05:00</published><updated>2026-12-14T14:25:00-05:00</updated><author><name>L. Manoilescu</name></author><id>tag:lmanoilescu.github.io,2026-12-14:/Morris_and_Me/content_analysis</id><summary type="html">&lt;p&gt;The analysis conducted here is based on the Voyant analysis found at this link: https://voyant-tools.org/?corpus=08714c1989a2bf2c26ecd8229f9cf799. Voyant doesn't keep the stopwords when you export data (or at least that link does not contain stopwords), so make sure to enter the stopwords below, or stopwords of your own …&lt;/p&gt;</summary><content type="html">&lt;p&gt;The analysis conducted here is based on the Voyant analysis found at this link: https://voyant-tools.org/?corpus=08714c1989a2bf2c26ecd8229f9cf799. Voyant doesn't keep the stopwords when you export data (or at least that link does not contain stopwords), so make sure to enter the stopwords below, or stopwords of your own, if you want to work with the same/similar parameters to me.&lt;/p&gt;
+&lt;p&gt;Voyant does not indefinitely keep data, if you are viewing this website at a later date and the link is expired, you can upload the data into Voyant yourself and get the same results. To do this, open Voyant and upload all of the files from the morris_ocr_txt file in the github repository for this project, which can be found on my profile: https://github.com/lmanoilescu.&lt;/p&gt;
+&lt;p&gt;Enter the following words on the stoplist, the stoplist can be found by pressing the second to the right option on this menu, which pops up when you hover over any of the sections in Voyant.&lt;img alt="Image" src="Images/Pasted%20image%2020261213150119.png"&gt;&lt;/p&gt;
+&lt;p&gt;The stoplist is set to auto if you don't make any edits, you can edit the auto-filtered list and add the following words to achieve the same results that I did: morris, archive, png, image, january, owner, contd, text, td, tr, time, div, side, make, course, used, just, image_1, quite, way, day, left, right, like, years, use, mr, said, end, year, hand, run, running, far, days, place, necessary, know, th, say, number, round, case, high, possible, fact, near, point, seen, away, taken, having, position, matter, present, set, come, half, recently, second, head, means, known, align, order, times, think, hill, open, main, let, given, ago, image_2, months, hour, shall, came, really, center.&lt;/p&gt;
+&lt;h3&gt;Navigating Voyant&lt;/h3&gt;
+&lt;p&gt;When you click the link above, or enter the data yourself, Voyant will begin it's analysis and your tab should look like this (the word cloud is randomly generated using the top X number of terms you select each time you reload the page, this image uses the top 50 terms)&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213150736.png"&gt;&lt;/p&gt;
+&lt;p&gt;If you are ever confused about what a tool is or how it works, click the question mark icon in the top right of each section, and it will bring you to a page telling you how the tool works.&lt;/p&gt;
+&lt;p&gt;There are five sections:&lt;/p&gt;
+&lt;p&gt;(1) The top left section has the cirrus, terms, and links. Cirrus is the word clouds, terms is all of the words used in order of most frequent to least frequent, and has a graph showing the word's usage over time, and links shows the biggest links between various words. The size of words in the word cloud are in relation to the frequency that they appear in the corpus.&lt;/p&gt;
+&lt;p&gt;(2) The top middle section has the reader and TermsBerry. The reader is just every file in your corpus, and the TermsBerry shows the relationship between terms.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213151135.png"&gt;&lt;/p&gt;
+&lt;p&gt;This is an example of what the TermsBerry looks like. We can hover over the word "free," and Voyant tells us that the word appears 240 times, and each pink highlighted terms shows the collocate frequency for that term relative to the selected term. The collocate frequency is how often that term appears next to our selected term. In the above image, we can see that the most common word that appears next to the word "free," is the word "wheel." This might indicate that there are many listings for free wheels throughout the magazine. The most common terms are at the center and are the largest.&lt;/p&gt;
+&lt;p&gt;(3) The top right section shows trends and document terms. If you select a term by clicking on it in the terms page or in the word cloud, the trends tab will adjust to show the usage of that term across your corpus (in our case, over time). The document terms tab showcases the terms that appear in each file in your corpus, as well as a graph of the distribution of this term across each document.&lt;/p&gt;
+&lt;p&gt;Using the trends tab, here is an example of the usage of the word "great" across time. Please note that, due to OCR-ing constraints, only 21 issues of the magazine are available, the January issue of each year between 1925-1945. This means that these observations are not indicative of major concerns or discourse in each year. This can be seen in the prevalence of words such as "January," "winter," or "cold," which are likely only frequent due to using January issues.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213152352.png"&gt;&lt;/p&gt;
+&lt;p&gt;We can see that the word does not consistently appear throughout the issues. There is a large drop off beginning in the January 1941 issue, which makes sense as it coincides with the outbreak of the Second World War in Europe (but remember that this does not mean it must be the case, as this is only one issue from each year). If you click on any of the dots visible in the graph, it will open the "contexts" tab in the fifth section of the website, in which you can see every instance this word is used and the sentence it was used in. Here is all the instances of the word "great" and its contexts in the January 1945 issue.&lt;img alt="Image" src="Images/Pasted%20image%2020261213152617.png"&gt;&lt;/p&gt;
+&lt;p&gt;(4) The bottom left section has a summary, documents, and phrases tab. The summary tab has basic information about your entire corpus. The documents tab has the list of files and basic information about each. The phrases tab has a list of phrases used in your corpus, which you can sort by count or length, and also see the frequency over time.&lt;/p&gt;
+&lt;p&gt;(5) The bottom right section has a contexts, bubblelines, and collocates section. The contexts tab show the contexts for each term as selected in the previous sections, with an example available above. The bubblelines tab showcases the usage of the term over time using bubbles that are larger or smaller depending on the frequency of the term throughout each issue. The collocates tab showcases which word the selected word appears most frequently beside.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213153744.png"&gt;&lt;/p&gt;
+&lt;p&gt;An example of the bubblelines tab and the word "great."&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213153831.png"&gt;&lt;/p&gt;
+&lt;p&gt;An example of the collocates tab with the word "great." We can see that the three most common terms that the word appears next to is "deal," "road," and "britain."&lt;/p&gt;
+&lt;p&gt;As a general note, Voyant has a built in sentiment analyzer. This means that terms that the words program thinks are positive are highlighted with green, and terms that the program thinks are negative are highlighted in red. This is why the word "great" is highlighted in the above images. An example of the collocates tab with the word "petrol" is available below for comparison purposes.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213154133.png"&gt;&lt;/p&gt;
+&lt;p&gt;Finally, each section has it's own search bar, to search for specific terms using the tools that that section offers.&lt;/p&gt;
+&lt;h2&gt;Why Voyant?&lt;/h2&gt;
+&lt;p&gt;Voyant, and other digital tools, provide avenues for historians to look at large corpuses of data in ways that are not possible, or extremely difficult and tedious, to do manually. They also provide visualizations of data that allow historians to make observations using data that would not otherwise be visible to us. Voyant is ultimately a tool for doing digital history that reveals trends, networks, and pieces of data that can be analyzed in congruency with manual primary or secondary source evidence.&lt;/p&gt;
+&lt;h2&gt;Basic Observations&lt;/h2&gt;
+&lt;p&gt;This is a list of basic observations made from the data that Voyant gives us. This is not an in-depth analysis, and is not in an argumentative or narrative format.&lt;/p&gt;
+&lt;p&gt;Using the summary tab, we can see that this corpus has 21 documents, 650 014 total words, and 28 870 unique words. The longest document was the 1934 issue with 38 118 words, followed by the 1925, 1926, 1931, and 1945 issues. The shortest document was the 1943 issue with 16 995 words, followed by 1940, 1944, 1941, and 1942. &lt;/p&gt;
+&lt;p&gt;The 1940s are generally underrepresented with the exception of 1945. This is something that we have to consider in our analysis and in the data, as not all of the issues contribute evenly to the total amount of text, and discourses that are present in these five issues will be less present in the terms tab, word clouds, and other tools that analyze frequency. There are various factors that these smaller issues sizes could be contributed. The first possibility is that the outbreak of war lead reduced members of the company, leading to smaller issues. Another possibility is the mergers and relaunches of the company that could indicate struggle within the early 1940s, with the magazine renaming itself to "New Outlook on Motoring" in 1945. This could also indicate why this year had a larger issue. &lt;/p&gt;
+&lt;p&gt;The issues with the highest vocabulary density are 1940, 1943, 1944, and 1941. This could be attributed to the smaller issue sizes, but could also reflect changes in motoring culture and society. The First and Second World Wars were major periods of technological innovation, and increased vocabulary could reflect new innovations in motoring technology. Going further, an interesting analysis to be performed could be comparing what new terms are introduced during the 1940s. Right now, this is an analysis that is possible to do manually through parsing through the terms tab and viewing the frequency graphs, however I'm not sure if this is a feature Voyant offers or if it is possible to create a program to do this.&lt;/p&gt;
+&lt;p&gt;These are the 100 most common terms across the 21 issues: car, road, engine, miles, cars, good, great, water, oil, motor, petrol, speed, top, roads, small, motorist, work, style, clutch, london, traffic, man, driving, motoring, gear, oxford, bridge, driver, wheel, cowley, large, street, people, air, service, owners, best, winter, light, interesting, home, garage, town, british, drive, church, fitted, night, turn, war, view, wheels, free, control, cold, trouble, certain, rear, power, life, feet, radiator, brake, valve, m.p.h, pass, better, sir, short, interest, weather, battery, going, local, easy, starting, built, england, result, cylinder, body, look, spring, important, city, black, men, early, drivers, type, start, white, vehicles, transport, models, able, need, st.&lt;/p&gt;
+&lt;p&gt;The terms man (368), sir (214), and men all appear within the top 100 terms, while women (52), woman (75), and lady (67) are much less frequent. The words male (16) and female (12) appear similar amounts. Below are three graphs comparing the terms man and woman, men and women, and sir and lady.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261214025255.png"&gt;
+&lt;img alt="Image" src="Images/Pasted%20image%2020261214025309.png"&gt;
+&lt;img alt="Image" src="Images/Pasted%20image%2020261214025323.png"&gt;&lt;/p&gt;
+&lt;p&gt;Looking at terms like m.p.h can be useful in looking at things like technological advancement and changing infrastructure over time. The reasoning behind this is due to some manual reading of the issues, where many mentions of the word m.p.h. are used in the context of discussing changing speed limits. The increase of speed limits can reflect how cars are getting faster and more advanced, as well as how roads and transit infrastructure is changing as society develops into a carscape. Using Voyant to view the contexts of the word m.p.h through the trends tab, we can also see that speed is used to discuss the new speeds that cars are increasingly able to reach, which reflects the same changes in regards to advancement and infrastructure. The other usage of the term appears in relation to driving manuals and handbooks, and discussing what speeds are appropriate to drive in various conditions. This analysis is another key moment to draw attention to the limit of scope, and how these magazines are not necessarily representative of their years. Below is an image of the trends graph for this term. Please note that this graph is not accurate in representing the total discourse in each year and is not representative of change over time, as it is disproportionately effected by the specific stories that each issue features.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261213181822.png"&gt;
+We can see that there is a large spike in 1938. We are looking at only one issue from 1938, and taking a look at the contexts page, we can see that, out of 20 mentions of m.p.h in this issue, 14 of them are all from the same article which discusses new speed records. Therefore, this issue is likely not representative of the whole of 1938, and it would be inaccurate to describe 1938 as a year in which many land speed records were broken as opposed to other years, as we lack the data to make those comparisons.&lt;/p&gt;
+&lt;p&gt;The word war appear rarely before 1940 where it then balloons, continuing to 1945, which aligns with the outbreak of war in Europe.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261213184943.png"&gt;
+In it's early appearances in the 1920s, the word appears next to a variety of concepts, such as referring back to the Great War, discussing war medals, and referring to the "petrol war." An interesting appearance occurs in the January 1936 issue, which seems to be the first appearance amongst the 21 documents that discusses the usage of cars in warfare and cars as more effective than horses.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261213185333.png"&gt;
+Snippet of excerpt from the reader tab, January 1936. As of 1940 onwards, the majority of mentions of the war is in reference to the Second World War.&lt;/p&gt;
+&lt;p&gt;We can also see indications of audience that go against some early hypotheses that I had about this data. I predicted that the magazine would start exclusively British, and expand to be more international and feature discourse, brands, and topics relevant to mainland Europe. This did not end up being the case. The first non-British city or country name to appear is the word France, which is the 724th most common word. Below is an image comparing the usage of the word London, the most common geographical location, to the word France.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261213202146.png"&gt;
+This can showcase how Morris Owner remained firmly grounded in British culture and society throughout this 21 year period, again accounting for the small corpus.&lt;/p&gt;
+&lt;p&gt;Words like small/large/big/little also appear. Spikes or trends upwards or downwards in these words could reflect changing fashions and styles, but in this case, the usage of all size-related words does not change over time and does not showcase any clear trend. This could be a consequence of the small data set used in this corpus, or there could just be no clear size-related trends. Secondary source research indicates that cars generally became smaller over time as a result of increasing accessibility and selling to middle-class buyers, but this is not reflected in the 21 issues we are analyzing here.&lt;img alt="Image" src="Images/Pasted%20image%2020261213185818.png"&gt;&lt;/p&gt;
+&lt;p&gt;The spike in 1931 can be attributed to the inclusion of formatting data in this issue, in which the OCR describes an image that occurs on the page multiple times, as shown below.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261214025921.png"&gt;&lt;/p&gt;
+&lt;p&gt;It's interesting to see the drop off in the frequency of the most common terms. The most common term, car, is used 2511 times, and used quite consistently throughout the 21 year period. The second term, road, is used 1610 times, and is common throughout but has a spike in 1926 and 1933. Due to the corpus size constraints, we can't make broad statements about these years, however, such as naming these years as moments of widening carscape infrastructure. The third most common term, engine, appears 922 times, and is generally static in it's frequency before a spike in the 1940s.&lt;img alt="Image" src="Images/Pasted%20image%2020261213190205.png"&gt;
+Although these three terms are our top three most frequent words, the graph above can showcase the gap between each of these top three. If we add our next two most common words, cars and good, the discrepancy becomes more clear. The most common term, car, is clearly visible, the second term, road, is visible but has muddier areas, and the next three most common terms all blend together in frequency.&lt;img alt="Image" src="Images/Pasted%20image%2020261213190329.png"&gt;&lt;/p&gt;
+&lt;p&gt;The words winter, cold, and January appear among the more common words. This is almost certainly a result of the dataset that I am using, being January issues. I believe that if you were to expand the corpus to include all twelve months, these words would disappear.&lt;/p&gt;
+&lt;p&gt;Voyant also shows us the most unique/distinctive terms in each issue, although these are less useful because they lack the filtering abilities that our cirrus and terms page have, which means that words involved in the formatting and html of the issues appears more frequently.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261212152625.png"&gt;
+What happened in 1936 and why does the word nipple appear seventeen times in 1928...&lt;/p&gt;
+&lt;p&gt;(In 1936, there is an advertisement entirely in Japanese at the end of the issue. In 1928, there is an article discussing "Enots nipples," a car part that is found on some older British cars. These are generally called zerks today.)&lt;/p&gt;
+&lt;p&gt;One option for taking this research a step further could be do perform a sentiment analysis, however sentiment analysis does raise some issues of its own (how to decide what word is considered positive/negative/other values, and who is the one making those decisions?). Doing a sentiment analysis on various words, such as speed, women, war, London, or whatever is relevant to your research, can show the contexts that this word is used in, if these topics are spoken about positively or negatively, and other information depending on the sentiment analysis program being used.&lt;/p&gt;
+&lt;h2&gt;Conclusions: What Does the Data Tell Us?&lt;/h2&gt;
+&lt;p&gt;The size of the corpus that this project deals with isn't large or expansive enough to make any definitive claims about change over time within motoring technologies or motoring discourses in Britain between 1925-1945. What it can do, however, is give a glimpse into how digital tools can be used to analyze change over time, and begin hinting at possible trends within this corpus.&lt;/p&gt;
+&lt;p&gt;Returning to my three early hypotheses, (1) increasing women over time, (2) expanding geographically over time, and (3) increasing car brands over time, none of these three things came true in the analysis that these 21 issues provided. However, as we've seen with specific issues and the impact a single article can have, this doesn't necessarily mean that these hypotheses are entirely untrue. Based on analysis from the data available to us in Voyant, I feel confident in determining that it is likely that a magazine made for the Morris car company deals with Morris cars, and that the have a primarily British audience and consumer base. My expanding women's theory, however, could still prove fruitful if you analyzed a larger corpus of data. As we saw with women's analysis, the terms do not contain any spikes in trend, and any spikes that were to occur would not be representative of that year in motoring. That is to say, the data that I used is not sufficient to make conclusive claims about women in motoring, international motoring as visible in this magazine, or a variety of car brands over time, although I personally feel more confident about two of these topics than the third.&lt;/p&gt;
+&lt;p&gt;In answering the question of what the data can tell us, I believe the collocates and the TermsBerry tabs are the most useful. For very common terms, such as engine, petrol, great, or British, a manual analysis using the data from Voyant can show us that these terms are used consistently next to the same other terms, which indicates the contexts that they are used in. This alone does not draw us to any conclusions about the significance of these words or what discourses surrounded them, but opens the door for further forms of analysis. Using the contexts tab, a further analysis could extract all the contexts of each term, ideally across the full magazine and not the limited issues featured here, and track those dominant discourses over time. One method of doing this using Voyant would be to extract all sentences or paragraphs that surround the term and place them into one document, and upload that document into Voyant.&lt;/p&gt;
+&lt;p&gt;Unrelated to an analysis of the data, Voyant and digital tools can also be beneficial to use as in-depth searching methods. If you are searching for one specific term within a corpus, and that document has OCR, you can ctrl + F to find all instances of that word. This method requires significant manual combing, pattern recognition, and tedious tracking from the researcher, however. If you upload that corpus into Voyant, you can search for that same term through Voyant's tools, which automates processes of collocation, trends over time (or over whatever factor your research looks at), and word frequencies, which could indicate the most common terms that appear next to your selected term. &lt;/p&gt;
+&lt;p&gt;To conclude: this corpus of data is too small to form any definitive conclusions, see any usable trends, or analyze the relationships and networks between words effectively. This does not mean that this project was useless, however. The analysis performed, data created, and scripts written provide a meaningful basis for further research, and call for new possibilities of what can be done in the world of motorsport research, working with periodicals in historical research, and ways to use various digital tools to analyze data.&lt;/p&gt;</content><category term="misc"/></entry><entry><title>Further Readings</title><link href="https://lmanoilescu.github.io/Morris_and_Me/further_readings" rel="alternate"/><published>2026-12-14T14:25:00-05:00</published><updated>2026-12-14T14:25:00-05:00</updated><author><name>L. Manoilescu</name></author><id>tag:lmanoilescu.github.io,2026-12-14:/Morris_and_Me/further_readings</id><summary type="html">&lt;p&gt;I made reference to various events throughout the history of motorsport in my analysis and unessay sections. If you want to know more about any of these factors, here are the articles the foundational articles and books that inform my research for this project.&lt;/p&gt;
+&lt;p&gt;Morrison, Kathryn A., and John Minnis …&lt;/p&gt;</summary><content type="html">&lt;p&gt;I made reference to various events throughout the history of motorsport in my analysis and unessay sections. If you want to know more about any of these factors, here are the articles the foundational articles and books that inform my research for this project.&lt;/p&gt;
+&lt;p&gt;Morrison, Kathryn A., and John Minnis. Carscapes : The Motor Car, Architecture and Landscape in 
+    England. New Haven: Yale University Press, 2012.&lt;/p&gt;
+&lt;p&gt;O’Connell, Sean. The Car and British Society: Class, Gender, and Motoring, 1896-1939. 
+    Manchester, UK: Manchester University Press, 1998.&lt;/p&gt;
+&lt;p&gt;Scharff, Virginia. Taking the Wheel: Women and the Coming of the Motor Age. New York: Free 
+    Press, 1991.&lt;/p&gt;
+&lt;p&gt;Thomas, David, Len Holden, and Tim Claydon. The Motor Car and Popular Culture in the 20th 
+    Century. Aldershot, Great Britain: Ashgate, 1998.&lt;/p&gt;
+&lt;p&gt;If you are generally interested in pursuing motorsport research, specifically gendered research, here are some additional resources related to the sociocultural development of motoring and motorsport.&lt;/p&gt;
+&lt;p&gt;Aria, Eliza. Woman and the Motor-Car: Being the Autobiography of an Automobilist. London, 
+    England: Sidney Appleton, 1906.&lt;/p&gt;
+&lt;p&gt;De Havilland, Gladys. The Woman’s Motor Manual. Verlag: Temple Press Ltd, 1918.&lt;/p&gt;
+&lt;p&gt;Dunn, James A. Driving Forces : The Automobile, Its Enemies, and the Politics of Mobility. 
+    Washington, D.C: Brookings Institution Press, 1998.&lt;/p&gt;
+&lt;p&gt;Chen, Eva. “Pretty Women Don’t Drive: Early Women Motorists and the Taming of the 
+    Motor-Car.” Women’s Studies (New York) 49, no. 2 (2020): 149-79.&lt;/p&gt;
+&lt;p&gt;Clarsen, Georgine. Eat My Dust : Early Women Motorists. Baltimore: Johns Hopkins University Press, 
+    2008.&lt;/p&gt;
+&lt;p&gt;Howe, Olivia R. “Hitting the Barriers – Women in Formula 1 and W Series Racing,” The 
+    European Journal of Women’s Studies 29, no. 3 (2022): 454-69.&lt;/p&gt;
+&lt;p&gt;Jakubowska, Honorata. “The Awkward Gender Politics of Formula 1 as a Promotional Space: 
+    The Issue of ‘Grid Girls.’” In The History and Politics of Motor Racing, edited by David 
+    L. Andrews, Stephen Wagg, and Damion Sturm Cham: Springer International Publishing, 
+    2023: 271-91.&lt;/p&gt;
+&lt;p&gt;Kochanek, Jill, Davis, Megan, Erickson, Karl, and Ferguson, David. “More than ‘Just a Driver’: 
+    A Study of Professional Women Racecar Drivers’ Agency in Motorsport,” Psychology of 
+    Sport and Exercise 52 (2021).&lt;/p&gt;
+&lt;p&gt;Kreitzer, Alison M. “Masculinity, Whiteness, and Technological Play in Dirt Track Automobile 
+    Racing, 1924-1960.” Dissertation, University of Delaware, 2017.&lt;/p&gt;
+&lt;p&gt;Kreszock, Martha, Wise, Suzanna, and Freeman, Margaret. “Just a Good Ol’ Gal: Pioneer Racer 
+    Louise Smith.” In Motorsports and American Culture: From Demolition Derbies to 
+    NASCAR, 1st ed., edited by Mark D. Howell and John D. Miller. Lanham, MD: The 
+    Rowman &amp;amp; Littlefield Publishing Group, 2014.&lt;/p&gt;
+&lt;p&gt;Levitt, Dorothy. The Woman and the Car: A Chatty Little Handbook for All Women Who Motor 
+    or Who Want to Motor. London, UK: John Lane, the Bodley Head, 1909.&lt;/p&gt;
+&lt;p&gt;Lezotte, Chris. “From Powder Puff to W Series: The Evolution of Women-Only Racing.” In The 
+    History and Politics of Motor Racing, edited by David L. Andrews, Stephen Wagg, and 
+    Damion Sturm Cham: Springer International Publishing, 2023: 247-70.&lt;/p&gt;
+&lt;p&gt;Lezotte, Chris. “Pink Power: The Barbie Car and Female Automobility.” Journal of American 
+    Culture (Malden, Mass) 46, no. 3 (2023): 197-208.&lt;/p&gt;
+&lt;p&gt;Matthews, Jordan J.K, and Pike, Elizabeth C.J. “‘What on Earth Are They Doing in a 
+    Racing Car?’: Towards an Understanding of Women in Motorsport.” International 
+    Journal of the History of Sport 33, no. 13 (2016): 1532-50.&lt;/p&gt;
+&lt;p&gt;Merriman, Peter. Mobility, Space and Culture. 1st ed. Abingdon: Routledge, 2012.&lt;/p&gt;
+&lt;p&gt;Parkin, Katherine J. Women at the Wheel : A Century of Buying, Driving, and Fixing Cars. 
+    Philadelphia: University of Pennsylvania Press, 2017.&lt;/p&gt;
+&lt;p&gt;Pflugfelder, Ehren Helmut. “Something Less than a Driver: Toward an Understanding of 
+    Gendered Bodies in Motorsport.” Journal of Sport and Social Issues 33, no. 4 (2009): 
+    411-26.&lt;/p&gt;
+&lt;p&gt;Rice, Jenny and Saunders, Carol. “‘Mini Loves Dressing Up’: Selling Cars to Women.” In The 
+    Motor Car and Popular Culture in the Twentieth Century, ed. Thomas D. Holden, T. 
+    Claydon London: Ashgate, 2000.&lt;/p&gt;
+&lt;p&gt;Shackleford, Ben A. “Masculinity, Hierarchy, and the Auto Racing Fraternity: The Pit Stop as a 
+    Celebration of Social Roles.” Men and Masculinities 2, no. 2 (1999): 180-196.&lt;/p&gt;
+&lt;p&gt;Sheller, Mimi. “Mobility, Freedom and Public Space.” In The Ethics of Mobilities: Rethinking 
+    Place, Exclusion, Freedom and Environment, 1st ed., edited by Sigurd Bergmann. United 
+    Kingdom: Routledge, 2008.&lt;/p&gt;
+&lt;p&gt;Sloop, John. “Riding in Cars Between Men.” Communication and Critical/Cultural Studies, no. 
+    3 (2005): 191-213.&lt;/p&gt;
+&lt;p&gt;Young, I. M. “Throwing Like a Girl: A Phenomenology of Feminine Body Comportment, 
+    Mobility, and Spatiality.” In Throwing Like a Girl and Other Essays in Feminist 
+    Philosophy and Social Theory. Bloomington: Indiana University Press, 27-45, 1990.&lt;/p&gt;</content><category term="misc"/></entry><entry><title>Process Notes</title><link href="https://lmanoilescu.github.io/Morris_and_Me/process_notes" rel="alternate"/><published>2026-12-14T14:25:00-05:00</published><updated>2026-12-14T14:25:00-05:00</updated><author><name>L. Manoilescu</name></author><id>tag:lmanoilescu.github.io,2026-12-14:/Morris_and_Me/process_notes</id><summary type="html">&lt;p&gt;These are an edited and more formalized version of my process notes from my experience with this project. There are four sections: pre-project planning, the plan, the process, and what's next. The first three sections are near-identical copies of my notes throughout the process of planning and doing, just cleaned …&lt;/p&gt;</summary><content type="html">&lt;p&gt;These are an edited and more formalized version of my process notes from my experience with this project. There are four sections: pre-project planning, the plan, the process, and what's next. The first three sections are near-identical copies of my notes throughout the process of planning and doing, just cleaned up and made more legible to read for someone who is not me. The final section is written after completing the process. It is not necessary to read the contents of this page, however, I strongly recommend reading the "What's Next?" section at the end.&lt;/p&gt;
+&lt;h2&gt;Pre-Project Planning&lt;/h2&gt;
+&lt;p&gt;These are the notes for the plans that I had before attempting to begin this tutorial, please note that many of these ideas did not end up panning out in the final project. Reflections can be found in the unessay.&lt;/p&gt;
+&lt;p&gt;The Plan:
+- Take the PDFs which have no OCR from the Morris Owner website
+- Use the Google colab that Dr. Graham sent me to convert it into .md files
+- Create an ordered data set using the Jon Crump programminghistorian tutorial
+    - Goal: an ordered data set with issue: year, issue: month, total words, individual word occurrences
+- Turn this data into visualizations in some way
+- Write a .md file and use Jekyll or Pelican to turn it into a website
+- Then: is it possible to draw any useful trends from the data? What types of analysis can I perform?
+- Considerations: During our Nov. 5 class, we talked about how we want our metrics to work and to support the stories we want to tell, so I am thinking a lot about how to display relationships and what structures I want to use&lt;/p&gt;
+&lt;p&gt;Goals:
+- I want to look at geographical change over time
+    - Morris Owner is a British magazine, does it start in Britain and expand more internationally over time?
+    - How will I go about doing this?
+        - Manually searching for X terms?
+        - What am I looking for to indicate geographic change? Countries mentioned? Brands? City names?
+            - If I'm searching for country names, how will I do that? Eg. Germany, German, Germanic, etc.
+        - Pulling lists of car brands, countries, etc from the internet and using that, but there are still issues. Eg. Morris no longer exists as a company, if I pulled a list from the website, what brands would it include?
+- Looking at speed limits?
+    - How increasing speed limits reflects advancing technology and motorcars that go faster, as well as more intensive car infrastructure.
+- Could I write a program that could output page numbers of where mentions of women/lady/girl/female occur?&lt;/p&gt;
+&lt;p&gt;Concerns/Questions:
+- When setting out what I want to do, what is better to automate, and what is more efficient to do manually? Where can I not do things by hand?&lt;/p&gt;
+&lt;h2&gt;THE PLAN.&lt;/h2&gt;
+&lt;h3&gt;Step 1: Acquiring my dataset&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Get the files from Morris Owner downloaded on my computer&lt;/li&gt;
+&lt;li&gt;I want to do a 20 year analysis of Morris Owner from 1925-1945, covering the interwar period until the end of the Second World War. &lt;ul&gt;
+&lt;li&gt;I know from secondary research that WWII was a significant moment for the expansion of motoring accessibility and infrastructure, so this is a fruitful time to analyze.&lt;/li&gt;
+&lt;li&gt;Why these years: Morris Owner ran from 1924-1947, but the first and final two years are missing a lot of issues, so I think it's better to use 1925-1945 because it has a fuller dataset.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;POSSIBLE METHOD: writing a script to download the files instead of manually doing it&lt;ul&gt;
+&lt;li&gt;Taking a look at the URLs for each file, they are all very similar. Eg.  morris-archive.co.uk/F-L-I-P/MO1933_01.html vs https://morris-archive.co.uk/F-L-I-P/MO1933_02.html .&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 2: OCRing my files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The basis of this will be the colab notebook that Dr. Graham sent me.&lt;/li&gt;
+&lt;li&gt;The code from this notebook seems to do one image at a time. The January 1925 file has 62 images. I might want to try doing something like this and modifying the code to do mass amounts of data at once, because the easiest way to do things seems like downloading all 252 issues (21 years, 12 issues a year) and then embedding that somehow with the code to allow the code to just do stuff to those files.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 3: Check the data: is it good/clean, or do I need to do something to it?&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Things like images, what happens to them and do I care?&lt;/li&gt;
+&lt;li&gt;What do I want to keep and filter out?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 4: Throw Everything into Mallet&lt;/h3&gt;
+&lt;h3&gt;Step 5: Cursory Analysis of Mallet Output, Deciding How to Move Forward&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On top of searching for the most common words, I also want to look for specific words.&lt;/li&gt;
+&lt;li&gt;Is this something that is possible to do in Mallet or do I need to use a different program to do this?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 6: Analyze the Data&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;I need to decide how I want to visualize the data&lt;/li&gt;
+&lt;li&gt;Right now, pre-analysis, I am thinking of NodeGoat or Voyant&lt;/li&gt;
+&lt;li&gt;Basically, analyze the data and see what methods are available and viable for me to visualize the data in ways that tell/show us something that matters&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 7: Visualize the Data as Decided by Step 6&lt;/h3&gt;
+&lt;h3&gt;Step 8: Analyze the Visualizations&lt;/h3&gt;
+&lt;h3&gt;Step 9: Make the .md File for the Website&lt;/h3&gt;
+&lt;h3&gt;Step 10: Make Website&lt;/h3&gt;
+&lt;h3&gt;Step 11: Submit&lt;/h3&gt;
+&lt;h2&gt;The Process Begins...&lt;/h2&gt;
+&lt;p&gt;(editing Laura: these notes are NOT a tutorial, as throughout you will see me encounter problems, do things wrong, and go back and fix things. These are just the process notes from as I was actively thinking through and figuring out what I wanted to do and how I wanted to do it)&lt;/p&gt;
+&lt;p&gt;Goal: write a script to download everything I need from Morris Owner
+- I feel like this will be similar to stuff we did in class re: brute forcing APIs?&lt;/p&gt;
+&lt;p&gt;I have vscode downloaded on my PC already, so I will be using vscode as my medium because everything can stay on my PC in it's neat little folder, which I prefer &amp;gt; giving everything to Google.&lt;/p&gt;
+&lt;h3&gt;Step 1: Make a Folder&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;I didn't use the website that Martha showed us, but I took the idea of formatting my folders ahead of time and applied it here&lt;/li&gt;
+&lt;li&gt;I made a folder on my desktop called HIST5706_Experiment&lt;/li&gt;
+&lt;li&gt;Inside of that folder, the following folders exist:&lt;ul&gt;
+&lt;li&gt;morris_pdfs - the PDFs of the Morris Owner magazines that I downloaded from https://morris-archive.co.uk/m_owner.html&lt;/li&gt;
+&lt;li&gt;morris_images - the PDFs from above converted into images using the script that Dr. Graham gave me (note. this script seems to only do one image at a time, so I will TRY to edit it in order to do all the files of multiple images at once)&lt;/li&gt;
+&lt;li&gt;morris_ocr - the .md files that the OCR creates from the images using the script from above&lt;/li&gt;
+&lt;li&gt;scripts - all the scripts I will be using during this experiment&lt;/li&gt;
+&lt;li&gt;website_md - the .md file that will become my website&lt;/li&gt;
+&lt;li&gt;website - the actual code for the website/making it exist using Pelican&lt;/li&gt;
+&lt;li&gt;notes - all my notes while doing the experiment, which I want to eventually make a tab on my website, or at least my github if no where else (editing Laura here: this page/document that you're reading right now are my notes!)&lt;/li&gt;
+&lt;li&gt;README.md - a readme :)&lt;ul&gt;
+&lt;li&gt;will contain: a link to my website, a title, a description, and a copy of what folder is&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 2: Start My Scripts&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;I made a new file in my scripts folder named morris_download.py&lt;/li&gt;
+&lt;li&gt;When I added the .py extension to the file name in vscode, a little pop-up on my screen asked if I wanted to download python, I hit yes and it auto-downloaded.&lt;/li&gt;
+&lt;li&gt;I am using python for three reasons:&lt;ul&gt;
+&lt;li&gt;(1) the script Dr. Graham gave me for OCRing is in python, so it seems best to stick to the language that the bulk of my work will be in&lt;/li&gt;
+&lt;li&gt;(2) a lot of the stuff we've done in class is python, so it's what I'm most familiar with&lt;/li&gt;
+&lt;li&gt;(3) python is very popular so I think it will be easy to find tutorials and other help online if I need it&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 3: Write the Script for Downloading Files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Step 3.1: google how to mass download stuff based on URLs&lt;ul&gt;
+&lt;li&gt;I found this article which seems the most approachable: https://medium.com/data-science/use-python-to-download-multiple-files-or-urls-in-parallel-1759da9d6535&lt;ul&gt;
+&lt;li&gt;Issues with this article: this guy is only downloading four articles so he just puts the four URLs into a list and then downloads off that list (I think?). I want to download 252 articles that have very similar URLs, so I am not interested in inputting every URL manually, because at that point I should just download the manually too cause it would be a similar amount of time. I think even writing this code is gonna take longer than manually downloading things, but I also feel like I should come out of a coding class having written at least one piece of code myself (INITIATIVE!)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Because this seemed to be a major issue before starting, I set off back to my original search query and found this: https://stackoverflow.com/questions/47489456/downloading-list-of-urls-files-using-loop-python&lt;ul&gt;
+&lt;li&gt;Based on the reply this guy got of adding n+1, it seemed to be better suited to my needs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;My basic understanding:&lt;ul&gt;
+&lt;li&gt;Example URL: https://morris-archive.co.uk/F-L-I-P/MO1933_02.html&lt;/li&gt;
+&lt;li&gt;I want a type of loop that, if it finds thing X, it does the thing then moves on to step two in the loop&lt;/li&gt;
+&lt;li&gt;Eg. I'm starting in 1925, so I want to download 1925_01, then 1925_02, etc., until 12, and then repeat as a loop to do the same thing for 1926&lt;/li&gt;
+&lt;li&gt;Not sure how to go about doing this&lt;/li&gt;
+&lt;li&gt;Instead of looping 1-12 I loop 25-45 then at each year I download months 1-12?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 3.2: Just Start Writing Shit&lt;ul&gt;
+&lt;li&gt;Throwing code against a wall, what I've done: I have a loop inside a loop that loops through years, and within that year loop, I loop through months and download everything&lt;ul&gt;
+&lt;li&gt;To get a better sense, I returned to the DHcode website from the start of the semester, but I didn't find it majorly helpful for what I'm trying to do here, although there is a module on writing loops which was nice&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Issue: I don't know how to effectively google search? I'm searching things, but the output isn't necessarily what I want, and I think part of that is I just don't really know what I want to do or how I want to do it because I don't know what tools I have or what is possible.&lt;ul&gt;
+&lt;li&gt;Eg. I googled how to loop through a list of numbers in python, which, turns out, is not what I want.&lt;/li&gt;
+&lt;li&gt;I don't want a list of 1-12, I want to apply those numbers to some type of list that I do not yet now.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;I googled "for loops python" and just clicked the w3schools link, which feels official to me because it has popped every time, but i don't know if it's actually official&lt;ul&gt;
+&lt;li&gt;https://www.w3schools.com/python/python_for_loops.asp&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;For Loops: after reading the above link, I slapped this into vscode:&lt;/li&gt;
+&lt;li&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261209094645.png"&gt;&lt;ul&gt;
+&lt;li&gt;For every year in the range of 25-46, then for every month in the range of 1-13, I want it to download&lt;/li&gt;
+&lt;li&gt;Year and month are variables, and the range is set to one number higher than what I want because of the way python works: it will go up to by not including the second number in the range&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 3.3: figure out how to get the Morris website into my code/give it a URL&lt;ul&gt;
+&lt;li&gt;I have a URL that I want to change slightly and then download something from each link&lt;/li&gt;
+&lt;li&gt;So basically, instead of giving it the URL I need to make a URL using the year and the month, because those are the only parts that change&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 3.4&lt;ul&gt;
+&lt;li&gt;(1) rethink my life&lt;/li&gt;
+&lt;li&gt;(2) cry&lt;/li&gt;
+&lt;li&gt;(3) panic&lt;/li&gt;
+&lt;li&gt;(4) google "making a changing URL python"&lt;ul&gt;
+&lt;li&gt;Basically everything said to use F strings, so I found the w3 article on python string formatting&lt;/li&gt;
+&lt;li&gt;F strings: allow me to format parts of a string by putting F in front of it, and use {} to contain shit&lt;/li&gt;
+&lt;li&gt;w3 example: &lt;ul&gt;
+&lt;li&gt;price = 59 &lt;/li&gt;
+&lt;li&gt;txt = f"The price is {price} dollars"&lt;/li&gt;
+&lt;li&gt;print(txt)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Applying this to my dataset, VOILA: &lt;ul&gt;
+&lt;li&gt;url = f"https://morris-archive.co.uk/F-L-I-P/MO19{year}_{month}.html"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;(5) FREAK THE FUCK OUT BECAUSE IT WORKED&lt;/li&gt;
+&lt;li&gt;(6) confess you actually lied because it didnt work&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 3.5: make single digit months work&lt;ul&gt;
+&lt;li&gt;Step 3.5.1: Show your progress to your partner in a moment of pride, where they proceed to crush your dreams by informing you that the link you are working with is the link to VIEW the files, not DOWNLOAD them&lt;/li&gt;
+&lt;li&gt;Step 3.5.2: Try Again.&lt;/li&gt;
+&lt;li&gt;The link for downloading is: https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_4_5/MO1945_10.pdf&lt;ul&gt;
+&lt;li&gt;It is very similar, it just has a .pdf at the end, and it has the year in two locations, one of which it is separated by underscores&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Attempt to do another loop by adding a variable year 2 with the range (2_5,4_5)&lt;ul&gt;
+&lt;li&gt;This did not work&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;My convoluted solution: split the loop up by decade, one loop for the 20s, one for the 30s, and one for the 40s&lt;/li&gt;
+&lt;li&gt;What I have:
+&lt;code&gt;python
+for year in range(1,10)
+    for year2 in range(1,10)
+        for month in range(01,13)
+            url = f"https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_2_{year2}/MO192{year}_{month}.pdf"
+            print(url)
+for year in range(1,10)
+    for year2 in range(1,10)
+        for month in range(01,13)
+            url = f"https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_3_{year2}/MO192{year}_{month}.pdf"
+            print(url)
+for year in range(1,10)
+    for year2 in range(1,10)
+        for month in range(01,13)
+            url = f"https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_4_{year2}/MO192{year}_{month}.pdf"
+            print(url)&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 3.5&lt;ul&gt;
+&lt;li&gt;Step 3.5.2&lt;/li&gt;
+&lt;li&gt;This didn't work: &lt;img alt="Image" src="Images/Pasted%20image%2020261209103439.png"&gt;&lt;/li&gt;
+&lt;li&gt;I changed to just use {year} for both times the year occurs, added colons which I forgot (editing Laura: the colons kicked my ass), and removed the 0 in 01, as python doesn't allow integers to begin with 0&lt;/li&gt;
+&lt;li&gt;It worked!
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209103911.png"&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Now to FINALLY fix single-digit months:&lt;ul&gt;
+&lt;li&gt;My convoluted solution part two: add another loop, one for single and one for double digit months, which looks like this:
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209104437.png"&gt;&lt;/li&gt;
+&lt;li&gt;AND IT WORKED!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 4: Getting Downloaded Files into My Folder&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Considerations: how do I tell it where to download stuff to, and I also want to be able to name the files that I am downloading&lt;/li&gt;
+&lt;li&gt;Google how to download files from URL python&lt;/li&gt;
+&lt;li&gt;Solution:  https://realpython.com/python-download-file-from-url/  and using f-strings to name files, the way that I did to download files
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209111620.png"&gt;&lt;/li&gt;
+&lt;li&gt;IT WORKEEEEDDDDDDDDDDDDDDD&lt;/li&gt;
+&lt;li&gt;(note: this screenshot is from before I fixed a minor error of writing the correct decade, it originally gave an error but once I fixed it by setting my 1920s loop to begin from 1925 it worked)&lt;/li&gt;
+&lt;li&gt;Issue: the March 1927 issue is missing, so my code crashes whenever it gets to March 1927&lt;/li&gt;
+&lt;li&gt;Solution: a try-except: tells the code to TRY to do something, but if it can't then to output something else instead, in my case, a message telling me what issue did not download using the print() command&lt;/li&gt;
+&lt;li&gt;Now my sections look like this (note: this screenshot forgot the f in front of the except statement, I added the f before I actually ran it):
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209113111.png"&gt;&lt;/li&gt;
+&lt;li&gt;Minor issue: it skipped 1930 because I started from 1 and not 0, and I forgot to format the months correctly for the 1930s and 40s&lt;/li&gt;
+&lt;li&gt;After all the corrections, this is what my code looked like:
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209114129.png"&gt;&lt;/li&gt;
+&lt;li&gt;This worked! Everything except the missing issue was successfully downloaded!&lt;/li&gt;
+&lt;li&gt;It downloaded directly into my 5706 folder instead of my downloads folder because I forgot to set it up, but I just manually moved them over.&lt;/li&gt;
+&lt;li&gt;Time taken from the first line of code written to getting working code: 2 hours and 51 minutes&lt;/li&gt;
+&lt;li&gt;I now have 251 issues, because of the missing issue&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 5: Turning PDFs into Images&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The colab notebook Dr. Graham sent me OCRs images, not PDFs like I have right now&lt;/li&gt;
+&lt;li&gt;The notebook only OCRs one page at a time, which, for 251 issues that are around 60 pages each, seems like an absolute nightmare, so I want to automate this somehow. &lt;/li&gt;
+&lt;li&gt;Preliminary thoughts: I want to split it into two sections, one for turning PDFs into images, and one for OCRing those images&lt;/li&gt;
+&lt;li&gt;Step 5.1: make a new script in my scripts folder called morris_image_conversion.py and populate it with my code&lt;/li&gt;
+&lt;li&gt;This is the base code that I'll be modifying
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209124933.png"&gt;&lt;/li&gt;
+&lt;li&gt;Step 5.1.1: Install pypdfium as instructed in the colab&lt;ul&gt;
+&lt;li&gt;I had to do this by launching vscode as administrator, or else it wouldn't work&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 5.1.2: I now want to loop through all the files that I downloaded in Step 4, turn all of the pages in each of those files into images using pdfium, then save those photos into my morris_images folder&lt;/li&gt;
+&lt;li&gt;I also used this step to rename the month from 01 to 1 to make things easier for the future&lt;/li&gt;
+&lt;li&gt;My code looks like this now:&lt;img alt="Image" src="Images/Pasted%20image%2020261209131339.png"&gt;&lt;/li&gt;
+&lt;li&gt;I ran this and it worked! It printed the name of every file that I got in Step 4.&lt;/li&gt;
+&lt;li&gt;Next, I want to load the documents using code from the colab:&lt;ul&gt;
+&lt;li&gt;pdf = pdfium.PdfDocument(filename)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;I ran into errors because of the missing March 1927 issue, so I added a try except just like the previous section, and now it looks like this&lt;img alt="Image" src="Images/Pasted%20image%2020261209132148.png"&gt;&lt;/li&gt;
+&lt;li&gt;This worked without errors! It didn't do anything because all I asked it to do was call the files.&lt;/li&gt;
+&lt;li&gt;Now I want to loop through all the pages of each file, so I will use this code from the colab as a base&lt;/li&gt;
+&lt;li&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261209132415.png"&gt;&lt;/li&gt;
+&lt;li&gt;This is what my full code now looks like, with comments explaining what I'm doing&lt;img alt="Image" src="Images/Pasted%20image%2020261209133755.png"&gt;&lt;/li&gt;
+&lt;li&gt;There were a lot of errors........&lt;/li&gt;
+&lt;li&gt;The issue: it was trying to save items to a folder that doesn't exist&lt;/li&gt;
+&lt;li&gt;There needs to be 251 folders because there are 251 magazine issues, and I don't want to do that by hand, so I used this tutorial: https://stackoverflow.com/questions/273192/how-do-i-create-a-directory-and-any-missing-parent-directories&lt;/li&gt;
+&lt;li&gt;I added the following to my try statements:&lt;ul&gt;
+&lt;li&gt;Path(f"morris_images\MORRIS_19{year_{month}.mkdir(parents=True, exist_ok=True) &lt;ul&gt;
+&lt;li&gt;There's a second curly bracket after the word year, however Obsidian automatically makes everything italicized if I add it in due to the underscore after it so I have left it out.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Running that code made all the folders but the folders are empty&lt;/li&gt;
+&lt;li&gt;Step 5.2: Fix Everything&lt;/li&gt;
+&lt;li&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261209134532.png"&gt;&lt;/li&gt;
+&lt;li&gt;This troubleshooting process took a very long time and involved making many small, small changes. The solution, however, was very large. I forgot to pip install pillow............&lt;/li&gt;
+&lt;li&gt;After some more troubleshooting of small issues (removing slashes at weird spots), it finally worked, and this is what it looked like.&lt;img alt="Image" src="Images/Pasted%20image%2020261209140014.png"&gt;&lt;/li&gt;
+&lt;li&gt;It worked!&lt;/li&gt;
+&lt;li&gt;It took 24 minutes to convert all the PDFs into images.&lt;/li&gt;
+&lt;li&gt;I now have a file called morris_images that looks like this:
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209142507.png"&gt;&lt;/li&gt;
+&lt;li&gt;Inside these folders, it looks like this.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261209142527.png"&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 6: OCR the Images&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;I will be using the colab notebook as a base again&lt;/li&gt;
+&lt;li&gt;I created a new file in the scripts folder titled morris_ocr_script.py&lt;/li&gt;
+&lt;li&gt;I started by importing the five things from the top of the colab notebook (glob, os, gc, torch, and PIL Image)&lt;/li&gt;
+&lt;li&gt;I already made the folder I want the transcriptions to go in in the pre-step procedure, so instead of creating an output directory I just set the output directory to morris_ocr, the file I already created&lt;/li&gt;
+&lt;li&gt;The colab notebook looks at multiple files in the same folder, I want to look at all the files in all the folders, so I need to make another loop&lt;/li&gt;
+&lt;li&gt;This is what my code looks like, it is very similar to colab, the changes are: I didn't have to make a directory because I already have one, I made a loop because I have multiple folders, and I used the pynative website (https://pynative.com/python-glob/) to globglob sort instead of the colab sorting because my files are named differently. I also changed the names of variables to something that made more sense to me.&lt;/li&gt;
+&lt;li&gt;It ran correctly and told me how many pages are in each issue. I double checked some of these results just to make sure it was correct, and it was. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261209165712.png"&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Now I have to actually OCR the images.&lt;/li&gt;
+&lt;li&gt;Using the colab as a base, this is what my code looks like:&lt;img alt="Image" src="Images/Pasted%20image%2020261209171850.png"&gt;&lt;/li&gt;
+&lt;li&gt;Pros: It worked!&lt;/li&gt;
+&lt;li&gt;Cons: &lt;img alt="Image" src="Images/Pasted%20image%2020261212192108.png"&gt;&lt;/li&gt;
+&lt;li&gt;IT IS SO SLOW. SO SO SLOW.&lt;/li&gt;
+&lt;li&gt;The first page took 10 minutes to OCR, the next few pages took around 7 minutes each. On the eighth page of the first volume, it ran for about 30 minutes and without doing anything so I just killed the program.&lt;/li&gt;
+&lt;li&gt;I tried to put all my code in a colab, which was able to actually OCR stuff (it wasn't as slow), but it still took around 90 minutes to OCR one issue of the magazine.&lt;/li&gt;
+&lt;li&gt;I have 251 issues.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 7: Reevaluate&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;I did not have the time to wait for the 15 days/376.5 hours it would take to OCR all of the volumes, this meant I had to reevaluate what I was going to do.&lt;/li&gt;
+&lt;li&gt;I sent my code to my partner, who has a better computer than I do, and asked him to run it on his PC.&lt;ul&gt;
+&lt;li&gt;Why not colab?&lt;ul&gt;
+&lt;li&gt;Colab has a maximum runtime, which means that I wouldn't be able to leave it running overnight, or while I'm at work or school, which vastly reduces the amount of time it can OCR.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;It took my partner's computer around 30 minutes per issue to OCR. This is faster, although still not amazing, but will allow me to work with more magazine issues than I would otherwise have.&lt;/li&gt;
+&lt;li&gt;I've instead chosen to evaluate 21 issues instead of the 251. Using his PC, I OCR-ed the January issue of each year from 1925-1945.&lt;ul&gt;
+&lt;li&gt;This time range will allow for some analysis of change over time, but each issue is not fully representative of the full year. In a full project in which the timeline is longer and you were to be aware of the time constraints earlier, I encourage a full analysis, but that is just not possible for this assignment.&lt;/li&gt;
+&lt;li&gt;The data will be skewed towards certain topics as a result of this, but this will be discussed further on the analysis page.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 8: Mallet&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Mallet is the first program that I will use to attempt to analyze the data, as I now have .md files for 21 issues of the magazine. &lt;/li&gt;
+&lt;li&gt;Step 7.1: installing mallet&lt;ul&gt;
+&lt;li&gt;I used the programminghistorian module for installing and using mallet: https://programminghistorian.org/en/lessons/topic-modeling-and-mallet&lt;/li&gt;
+&lt;li&gt;I followed the download instructions and it was largely very simple, the only difference is that I believe Windows has since been updated so the "System and Security" section of the Windows control panel has been renamed to just "System," but the contents are the same&lt;/li&gt;
+&lt;li&gt;As a separate note, this was the easiest to follow programminghistorian that I have encountered so far.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 7.2: importing my data to mallet&lt;ul&gt;
+&lt;li&gt;I followed the programminghistorian tutorial again to do this&lt;/li&gt;
+&lt;li&gt;I made a folder in mallet called test_morris_data, and I copied and renamed my 1925 OCR file to TEST_MORRIS_TRANSCRIPTION_1925_1.txt (note that I also changed the file from a .md to .txt by just renaming the last characters/changing the extension), and put it in that folder. &lt;/li&gt;
+&lt;li&gt;I started with a smaller sample size just to test out how mallet worked.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Step 7.3: do something with the data&lt;ul&gt;
+&lt;li&gt;I cd-ed over to the test_morris_data in the command prompt, again following the tutorial about how to move around in mallet&lt;/li&gt;
+&lt;li&gt;I followed the "Your first topic model" section of the tutorial but replaced the word tutorial.mallet with test_morris_data&lt;ul&gt;
+&lt;li&gt;This didn't work, that was because the tutorial.mallet was the OUTPUT of the command I was trying to do, and the test_morris_data was my INPUT data&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;I did this command next, as outlined in the tutorial: bin\mallet import-dir --input test_morris_data --output test2_morris_data --keep-sequence --remove-stopwords&lt;ul&gt;
+&lt;li&gt;this created a file called test2_morris_data, which would be the output location for what I did&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Then, to do something with my data, you need to train topics, so I entered this: bin\mallet train-topics  --input test2_morris_data&lt;ul&gt;
+&lt;li&gt;This used the output folder than I created in the previous step as my input to train topics&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;It looked like this&lt;img alt="Image" src="Images/Pasted%20image%2020261210100212.png"&gt;&lt;/li&gt;
+&lt;li&gt;I then entered this command from the tutorial, replacing filenames with my filenames: bin\mallet train-topics  --input test2_morris_data --num-topics 20 --output-state topic-state.gz --output-topic-keys test2_morris_output_file.txt --output-doc-topics tutorial_compostion.txt&lt;/li&gt;
+&lt;li&gt;This is what my directory now looks like:&lt;img alt="Image" src="Images/Pasted%20image%2020261210100414.png"&gt;&lt;/li&gt;
+&lt;li&gt;Step 7.4: do something with the data&lt;ul&gt;
+&lt;li&gt;For transparency, everything from this point onwards is done after the end-of-term meeting at Irene's, including all of the other files on this website.&lt;/li&gt;
+&lt;li&gt;Now that I understood how to use mallet, I want to put all of my data in.&lt;/li&gt;
+&lt;li&gt;In the mallet folder, I made a new folder called morris_data and put a copy of all my OCR-ed issues into it (I kept the originals in my original 5706 folder)&lt;/li&gt;
+&lt;li&gt;I entered this command: bin\mallet import-dir --input morris_data --output morris_output --keep-sequence --remove-stopwords&lt;/li&gt;
+&lt;li&gt;This made a new file in my directory called morris_output&lt;/li&gt;
+&lt;li&gt;Then I entered this command, based on the tutorial: bin\mallet train-topics --input morris_output --num-topics 20 --optimize-interval 20 --output-state topic-state.gz --output-topic-keys morris_data_file.txt --output-doc-topics morris_data_composition.txt&lt;ul&gt;
+&lt;li&gt;This opens my morris_output file, trains mallet to find 20 topics, outputs every word in my corpus into a compressed .gz file, outputs a text document showing me what the top key words are for each topic, and then outputs a text file indicating the breakdown, by percentage, of each topic; the optimize-interval is just to get better topics&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;The results of this still seemed somewhat gibberish-y, so I found an online mallet article which mentioned that I can use num-iterations to do more iterations which will create better results, and the default is 1000. I re-entered the same command as above but I added --num-iterations 2000 this time, and it looked like this:&lt;img alt="Image" src="Images/Pasted%20image%2020261212140701.png"&gt;&lt;/li&gt;
+&lt;li&gt;It also gave me a spreadsheet that looked like this, showing the weight of each topic.&lt;img alt="Image" src="Images/Pasted%20image%2020261212140537.png"&gt;&lt;/li&gt;
+&lt;li&gt;These results were still somewhat gibberish-y to me, and I want to filter out certain words because it doesn't yet feel like the results are helpful, although it is better than previous iterations.&lt;/li&gt;
+&lt;li&gt;Ultimately, due to difficulty with interpreting mallet results, I decided to switch tools.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 9: Voyant&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;https://voyant-tools.org/&lt;/li&gt;
+&lt;li&gt;Mallet didn't seem to be the most useful to me, it didn't have many simple ways to create visualizations, and I had trouble sorting out the filters, so I'm now moving onto Voyant, which is, on all accounts, much more user-friendly.&lt;/li&gt;
+&lt;li&gt;I first tried to import my files, but they have to be .txts, so I just made a copy of all of them and changed the extension from .md to .txt, and put them into a new folder I made in HIST5706 called morris_ocr_txt&lt;/li&gt;
+&lt;li&gt;Issue: thinking about what words I want to filter out, and Morris is a hard one&lt;ul&gt;
+&lt;li&gt;Morris is the name of the magazine but also a car company, and I don't think any search of the word Morris will be representative because the name of the magazine will appear too much, although it does feel bad to filter out because it is almost certainly the most discussed car company.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Note: it would be quite interesting to model these results with a magazine like Autocar, which covers a wide period of time. Our range here is 1925-1945, but the first big "boon" in car development and accessibility comes with the First World War, so Morris Owner doesn't cover that period. Autocar began in 1896, two years after the invention of the motorcar (or, the first internal combustion engined motorcar), and covers a wider breadth and more periods of intense innovation.&lt;/li&gt;
+&lt;li&gt;Now that I've renamed everything, I uploaded all 21 issues to Voyant, and it popped up with this.&lt;img alt="Image" src="Images/Pasted%20image%2020261212141759.png"&gt;&lt;/li&gt;
+&lt;li&gt;Why wasn't I using this the whole time...&lt;/li&gt;
+&lt;li&gt;I now want to remove certain words. The stoplist was set to auto, so I kept that auto and edited it to add some of my own stop words:&lt;ul&gt;
+&lt;li&gt;morris, archive, png, image, january, owner, contd, text, td, tr, time, div, side, make, course, used, just, image_1, quite, way, day, left, right, like, years, use, mr, said, end, year, hand, run, running, far, days, place, necessary, know, th, say, number, round, case, high, possible, fact, near, point, seen, away, taken, having, position, matter, present, set, come, half, recently, second, head, means, known, align, order, times, think, hill, open, main, let, given, ago, image_2, months, hour, shall, came, really, center&lt;/li&gt;
+&lt;li&gt;I found these words by going to the "Terms" tab on the top left, and browsing through the top terms, filtering out anything that I thought wasn't a representative or significant word within the top 200~ or so words&lt;/li&gt;
+&lt;li&gt;After filtering, this was the result:&lt;img alt="Image" src="Images/Pasted%20image%2020261212195230.png"&gt;&lt;/li&gt;
+&lt;li&gt;This was another random generation of those terms which I prefer because there are more horizontal words, and I also really liked the placement of man right above the word motorists in the top middle.&lt;img alt="Image" src="Images/Pasted%20image%2020261212150624.png"&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Now my data is set!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Step 10: Making a Website with Pelican&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;After I completed all of my writing, I set out to use Pelican to turn my github repository into a website, following this link: https://docs.getpelican.com/en/latest/install.html&lt;/li&gt;
+&lt;li&gt;Pelican appears to be a website intended for people familiar with coding already, as step 1 just gives us a line of code without telling us where to put it.&lt;/li&gt;
+&lt;li&gt;I opened my terminal /command prompt and entered: python3 -m pip install --user "pelican[markdown]"&lt;ul&gt;
+&lt;li&gt;This didn't work, so I retried the same command but just python instead of python3, and it worked.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Then I cd-ed over to my HIST5706 folder I made at the start. In this folder I had a folder called website_md. I dropped one of the OCR .md files in there to test it out.&lt;/li&gt;
+&lt;li&gt;Issue: Pelican has a making folders system, but I already formatted and made folders for my work&lt;/li&gt;
+&lt;li&gt;Issue: the next step is to type pelican-quickstart into the command prompt, it does not work and says it is not recognized as a command. I tried again with python at the start, because this was the solution to the same issue with mallet, and it said no such file or directory existed.&lt;/li&gt;
+&lt;li&gt;Did some troubleshooting with my partner. After trying to download pelican in command prompt, Windows powershell, and vscode, pelican never downloaded.&lt;ul&gt;
+&lt;li&gt;I looked in my scripts folder for python, and pelican wasn't there, but whenever I tried to download pelican, it said it already existed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Man.
+&lt;img alt="Image" src="Images/Pasted%20image%2020261213210600.png"&gt;
+(not my image)&lt;/li&gt;
+&lt;li&gt;I asked my partner to try it on his Windows PC, and all the steps just successfully worked. I'm not sure why they don't work on mine. This is what happens when I run pelican-quick-start&lt;/li&gt;
+&lt;li&gt;&lt;img alt="Image" src="Images/Pasted%20image%2020261213212240.png"&gt;&lt;/li&gt;
+&lt;li&gt;When I pip install pelican[markdown], however, it says everything is already installed. I don't know what to do at this point.&lt;img alt="Image" src="Images/Pasted%20image%2020261213212332.png"&gt;&lt;/li&gt;
+&lt;li&gt;I did pip uninstall pelican and then entered this command: python -m pip install "pelican[markdown]"&lt;ul&gt;
+&lt;li&gt;It told me everything was already installed. What.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;I did that exact command but did python -m pip uninstall "pelican[markdown]" then did the install command again, and it finally installed.&lt;/li&gt;
+&lt;li&gt;I did pelican-quickstart again and it didn't work. This EXACT process worked on my partner's PC.&lt;img alt="Image" src="Images/Pasted%20image%2020261213213003.png"&gt;&lt;/li&gt;
+&lt;li&gt;This is what pelican-quickstart looks like for him:&lt;img alt="Image" src="Images/Pasted%20image%2020261213213403.png"&gt;&lt;/li&gt;
+&lt;li&gt;I am going to install the newest version of python because I have 3.11 and 3.15 is out. &lt;ul&gt;
+&lt;li&gt;Oh my god 3.11 won't uninstall. If I press uninstall in the Windows add/remove programs it just does nothing.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Typing python --version tells me my python is 3.11 even though I've downloaded 3.15, but typing py --version tells me 3.15. So, everywhere it tells me to type python, I will type py instead, such as: py -m pip install "pelican[markdown]"&lt;/li&gt;
+&lt;li&gt;It worked!&lt;/li&gt;
+&lt;li&gt;I kept following the instructions from this: https://docs.getpelican.com/en/latest/quickstart.html&lt;/li&gt;
+&lt;li&gt;My website now looks like this:&lt;img alt="Image" src="Images/Pasted%20image%2020261213214817.png"&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What Next?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;This project has transformed from an in-depth analysis of the Morris Owner magazine data into something more of a tutorial on how to perform your own analysis using the tools that I did, with some of my analysis at the end. A bit of a hybrid--50% tutorial, 50% analysis.&lt;/li&gt;
+&lt;li&gt;Although I doubt anyone who does not personally know me will ever read this, I think that a lot of what I did here could be valuable and useful to other people, and so each section is written with an assumption that the reader does not know how to use the tools that I am discussing, and that they are interested in doing their own digital history, working with the same corpus that I am, or doing motorsport history.&lt;/li&gt;
+&lt;li&gt;For this specific project, the next steps would be to OCR the remaining 230 issues of Morris Owner that we downloaded earlier, or go on to download the available issues from years that I did not include in my scope.&lt;/li&gt;
+&lt;/ul&gt;</content><category term="misc"/></entry><entry><title>README</title><link href="https://lmanoilescu.github.io/Morris_and_Me/" rel="alternate"/><published>2026-12-14T14:25:00-05:00</published><updated>2026-12-14T14:25:00-05:00</updated><author><name>L. Manoilescu</name></author><id>tag:lmanoilescu.github.io,2026-12-14:/Morris_and_Me/</id><summary type="html">&lt;p&gt;This is a digital history project conducted for HIST 5706 at Carleton University in Ottawa, Canada. &lt;/p&gt;
+&lt;p&gt;This project is an examination of 21 issues from the Morris Owner magazine, examining the January issue of each year from 1925-1945. This website features five tabs: the administrative details (where you are right …&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is a digital history project conducted for HIST 5706 at Carleton University in Ottawa, Canada. &lt;/p&gt;
+&lt;p&gt;This project is an examination of 21 issues from the Morris Owner magazine, examining the January issue of each year from 1925-1945. This website features five tabs: the administrative details (where you are right now/the readme), a content analysis of the data using the digital tool Voyant, process notes on my "how" and "why" throughout the project, further readings, and the unessay. The listed order is the recommended read order. Reading the entirety of process notes is not necessary, but please be aware that there is significant amounts of paradata embedded into the process section as I rationalize and think through my decisions as I go. It is recommended to read the final section of the process, the "what's next?" All of the files and scripts that I am using to do this research can be found on the github repository, available on my profile, https://github.com/lmanoilescu. The website can be found at: &lt;/p&gt;
+&lt;p&gt;This website and the github repository will include my data, the transformations it underwent, my analytical apparatus, and my observations and conclusions. The Content Analysis section features all of my data, how to use and navigate it, and observations and conclusions drawn from it. The Process Notes section includes all of the steps I took and what I was thinking at each of them. As I mentioned, this section is not necessary to read, but will provide a lot of context for the unessay, and could be considered a supplemental reading for the unessay as it contains significant amounts of paradata which I discuss. The further readings section includes a number of books and articles that are related to the research of motorsport/motoring history. The unessay is a reflection on my entire process after its completion (with the exception of uploading everything to the website). &lt;/p&gt;
+&lt;p&gt;The recommended read order is content analysis, process notes, further reading, and conclude with the unessay.&lt;/p&gt;
+&lt;p&gt;The course content that I am using in this project is:
+- https://alpozturkcarleton.github.io/AlpTools/folder-structure-generatorv4.html
+- https://test-for-dh-tutorials.netlify.app/dashboard
+- https://programminghistorian.org/en/lessons/getting-started-with-markdown
+- https://docs.getpelican.com/en/latest/
+- https://programminghistorian.org/en/lessons/topic-modeling-and-mallet
+- http://wcaleb.org/blog/open-notebook-history
+- https://faculty.washington.edu/bmarwick/PDFs/Marwick_et_al_2017_SAA_Record_Sept.pdf
+- https://digitalhumanities.fas.harvard.edu/resources/sunsetting/
+- https://crdh.rrchnm.org/essays/v01-08-glitching-history/ (one of the optional selections from Current Research in Digital History)&lt;/p&gt;</content><category term="Home"/></entry><entry><title>Unessay</title><link href="https://lmanoilescu.github.io/Morris_and_Me/unessay" rel="alternate"/><published>2026-12-14T14:25:00-05:00</published><updated>2026-12-14T14:25:00-05:00</updated><author><name>L. Manoilescu</name></author><id>tag:lmanoilescu.github.io,2026-12-14:/Morris_and_Me/unessay</id><summary type="html">&lt;p&gt;Reflecting on my pre-project goals and the feasibility of what I wanted to do, one of my plans was to use Jon Crump's programming historian module in order to generate ordered data sets and clean up my "dirty" OCR. This was something that ultimately didn't end up happening, for two …&lt;/p&gt;</summary><content type="html">&lt;p&gt;Reflecting on my pre-project goals and the feasibility of what I wanted to do, one of my plans was to use Jon Crump's programming historian module in order to generate ordered data sets and clean up my "dirty" OCR. This was something that ultimately didn't end up happening, for two main reasons. The first reason was that a large part of that tutorial was dealing with cleaning up data, but the LightsOnOCR program that I used to OCR all of my files worked &lt;em&gt;incredibly&lt;/em&gt; well. I went through the first three issues and compared the PDF to the OCR, and it was genuinely perfect. There were no mistakes. The second reason was that I didn't find the information in the ordered dataset particularly unique or providing me anything that could not be provided to the same degree or better in Voyant. Basic information about word counts and frequencies were already provided to me, and all the analysis I could make about the results would be less in-depth than continuing in a different program instead.&lt;/p&gt;
+&lt;p&gt;The only concern that I have in regards to OCR-ing magazine issues, after completing the project, is the question of images. This is my first time working with this specific dataset, but I have generally worked with motoring handbooks, magazines, and newspaper articles in the past. A big part of motorsporting content is through visuals and images, which is something this OCR isn't trained to do, and instead output the words "png," and "image_1," "image_2," etc. The loss of images was something that I consider pretty major, however, this project was ultimately still very useful because the digital possibilities of working with mass texts unlocks new possibilities that aren't possible to do manually. Still, I mourn. I thought about somehow integrating images somehow, but remembering how other people in class mentioned images being incorrectly classified, and the fact that I am working with historical drawings of people and cars which look very different to how they look today, I didn't feel confident in any solution. I'm not sure if this is something that is possible to do digitally (perhaps a program that extracts all the images and puts them into one large file/folder for viewing?), but I think this project could be taken further through an image analysis as well.&lt;/p&gt;
+&lt;p&gt;I also want to reflect on some of the hypotheses that I make, although I do mention some of them in the analysis section as well. Geography ended up being practically non-existent. There are negligible mentions of other countries or non-British cities across the 21 issues that I looked at, which indicates that Morris Owner remained a firmly British magazine for the duration of its publication, or of what is digitized, at least. The only city names to appear with any notable frequency are Cowley, Oxford, which is the publication location of the magazine, and London. Using the context and TermsBerry tabs in Voyant to look at these appearances, it seems to be largely related to roads which are named London road, rather than the city itself (although the city appears as well.) Below is the TermsBerry page for London. The bubble being covered is "people," which has one connection.&lt;img alt="Image" src="https://lmanoilescu.github.io/Morris_and_Me/Images/Pasted image 20261213223813.png"&gt;&lt;/p&gt;
+&lt;p&gt;(as a side note, playing with TermsBerry was my favourite part of Voyant)&lt;/p&gt;
+&lt;p&gt;Continuing with my reflection on early hypotheses, I also predicted that an increasing amount of car brands would appear as the magazine went on, which, looking back, was a bit of a silly prediction to make, considering that this was the magazine for the MORRIS car brand. As a magazine serving the Morris car company, it seemed to solely focus on Morris cars. I'm not able to definitively analyze how much it discussed Morris as a brand, as I filtered the term Morris out of the analytical results/data. This is because the name of the magazine includes the term, and the name appears on almost every page in multiple locations, so it would be artificially inflated with references to the magazine itself, as well as formatting that includes the name. I don't really know what the best way to go about analyzing this aspect would be. One possible option could be to manually go through the .md or htmls for the OCR-ed data and count how many times Morris Owner appears as a title per page/issue for formatting or other reasons, and then allow for Morris to appear in word counts, and subtract the number of times it is mentioned per issue. I don't know if something like this could be automated. Because I only looked at 21 issues for this project, combing through them manually could be possible. However, if someone wanted to go through the whole run of the magazine that is available digitally, they would be looking at closer to 300 issues with around 60 pages each, making that less feasible. Overall, my car brand prediction was a flop, and I can't meaningfully analyze how they discuss the word "Morris" due to it's inclusion in the magazine's name.&lt;/p&gt;
+&lt;p&gt;My final prediction was that women would appear more throughout the duration of the magazine, which wasn't the case. This doesn't really surprise me, as the first major breakthrough moment for women's motoring in Britain was during the First World War. The interwar period was a brief period of regression, before women began motoring again during the Second World War. This is not to diminish the plight of women in gaining access to the driver's seat, but rather mourning the fact that this magazine did not begin its run before 1914, and so it cannot reflect those details. The other major factor that impacts this is scope, as I suspect that women's achievements would not appear in each issue, but rather only occasionally when they occur. This means that looking at only one issue per year severely diminishes the chance that women's achievements would appear in that issue. I believe that this is something that should be pursued if me or someone else were to take this research and expand the corpus to include the full availability of texts. Here is how the words women, lady, and woman appeared over time.&lt;img alt="Image" src="https://lmanoilescu.github.io/Morris_and_Me/Images/Pasted image 20261213225126.png"&gt;
+We can see that these three terms generally peak and dip at the same volumes, which indicates that they are appearing in the same articles which use a variety of language. Taking a look at the contexts tab, it appears that most of these occurrences are either women's motoring achievements, or fictional stories dispersed throughout the issues which feature women.&lt;/p&gt;
+&lt;p&gt;The searching for a specific word, its frequencies, and its contexts, such as what I discussed regarding women in motorsport, was something I set out to do from the outset of the project. The process notes were more of an optional section, so if you didn't read them, I'll briefly explain my run-ins with mallet here. I originally wanted to use mallet for topic modelling, and I discuss it quite a bit in my plans for this project. Using mallet was very simple, but I found the results somewhat difficult to parse, even after double the normal amount of iterations (mallet defaults to 1000 iterations, and I set it to 2000). Here are some images of what my mallet results looked like.
+&lt;img alt="Image" src="https://lmanoilescu.github.io/Morris_and_Me/Images/Pasted image 20261212140701.png"&gt;
+Filtering results is much more difficult, therefore, while the results are accurate for depicting topic models based on the most common terms in the corpus, they are not usable terms. The topic with the highest weight's (topic 2) first five terms re morris, road, car, owner, january. The second weightiest is topic 10, with car, morris, image], (image, div. The third is topic 7, with nut, war, light dynamo, series, and regulator. The first topic and second topic are all formatting terms, and the third term contains usable information, but after seeing what Voyant is capable of offering, I think there's very little reason to use mallet for the specific type of analysis I want to achieve in this project. I am less interested in these broader topics, and more interested in analyzing change over time, which I believe Voyant is better at doing. If I wanted to do a similar change-over-time analysis with mallet, one way to achieve this could be to model the topics from each issue, the entire corpus, by decade, or other separating factors, and compare those results to each other. Ultimately I chose not to do this because I felt Voyant was a better fit for what I wanted to do.&lt;/p&gt;
+&lt;p&gt;Next, I'll move on to reflecting on the process of doing these things themselves. If you didn't read the process section, here are the steps I took in order to produce the data and analysis I made: (1) make a folder to organize all of my code and data, (2) begin writing my codes by installing python, (3) write the first script for downloading the Morris Owner PDFs, (4) get the issues to download into the correct folder, (5), turn the PDFs into images, (6), OCR the images, (7) reevaluate my project after encountering OCR issues (to be discussed soon), (8) attempt to use mallet, and (9) input my data into Voyant. This final step is what gave me the data that I would use in this project.&lt;/p&gt;
+&lt;p&gt;The absolute biggest issue that I encountered was scope. The OCR-ing process came as a major shock and roadblock to me. Looking at my process notes, I thought that the program wasn't working and went through many revisions, but now that the OCR is over, I know that it was working the whole time, it was just enormously slow. OCR took around 10 minutes for the first page to be completed, and each subsequent page took around 7 or so minutes. For a full issue that was around 60 pages on average, this meant that one issue would take 423 minutes/7 hours. I had 251 issues that I wanted to OCR (granted, some of these issues were significantly shorter, around 40 pages). I believe this was a memory/GPU/CPU issue. When I was troubleshooting, I looked at my task manager and it consistently said very little GPU usage, which meant that it was OCR-ing using only my CPU. This might be because of the version of LightsOnOCR I was using (the free version), which meant it was slower/didn't use my GPU. I never fully ended up realizing what the specific issue was, as my partner's computer used more GPU than mine did when OCR-ing. It took overnight and a bit to OCR 21 issues of the magazine, and those are the issues that I am using as the base of my data and analysis.&lt;/p&gt;
+&lt;p&gt;At the start of the process, I started and stopped the OCR process multiple times because I waited for about 5 minutes and nothing happened, and I figured it would be quicker than this. As well as that, my computer was relatively fast at downloading and turning all the PDFs into images, so I also was going into the OCR process believing that my device was faster than average. I was running all my scripts through vscode, because that's what I already had on my device, and it meant I was able to keep everything contained internally on my computer. The base for the script I got for this was in a colab notebook Dr. Graham sent me, so I decided to try to see if a colab notebook was faster, and it was, but it was still around 90 minutes per issue. The other issue with colab was the time constraints, as colab has a maximum runtime for free users which meant I couldn't leave the script running overnight or at school/work. I ended up sending all my documents to my partner to run on his computer because his was able to OCR an issue every 30-45 minutes.&lt;/p&gt;
+&lt;p&gt;In terms of positive things, unessay-writing-Laura is very grateful for code-writing-Laura and the extremely thorough notes that they took. This made going through my ideas, code-snippets, and sources much easier a few weeks or days later. This also made troubleshooting issues easier when I could see exactly what I did and why when I was working earlier, as well as remembering why I was doing things in certain ways. I also appreciated the plan I made at the start, as, for me, it's much easier to do work when I have a definitive direction that I'm moving in, even if I end up changing that direction later. I also just had a lot of fun reading my process notes, because I definitely remember how it felt to be going through The Horrors, but once the process is over and you understand everything, it feels silly seeing what I struggled with at the start.&lt;/p&gt;
+&lt;p&gt;Another fun aspect was deciphering code and problem-solving once I actually knew how the code worked. When Dr. Graham sent me the colab notebook for OCR-ing a few weeks ago, I read through it, but had no idea what anything in it actually meant or did. When I started working on my own python scripts for this project, that was basically where I was at mentally. Throughout the process, as I consulted other online websites/tutorials (which can be found in the process section), read more code, and modified more stuff, I became increasingly more adept at navigating and understanding what the code did. This became pretty beneficial when it came to the final section and figuring out the most difficult part, which was how to apply the OCR colab notebook and modify it to OCR my documents in an effective way. If I had just copy-pasted everything like I wanted to at the start, it wouldn't have worked exactly how I wanted it to work. Now, I feel quite confident that I could recreate something like this if I had access to my process notes, and that I understand how the code works and could reasonably explain my scripts and my decision-making to someone else. &lt;/p&gt;
+&lt;p&gt;A minor regret I have from this whole process is the way I named documents. The only thing I was thinking about in naming my original documents was to make it clear exactly what the contents of that document was. This meant that I kept in things like the 0 in single digit months (like 01, 02, etc), which made sections of the code quite tedious and convoluted, because python doesn't allow integers to begin with a 0. Alongside this, the only difference in the documents is in the year, month, and file type. The year and month appear at the end of the file name, which means when I imported those files to a program like Voyant, the year and month are cut off from the display, so I can't easily see which issue each topic is occuring within. Below is an example of what I mean, as shown in the trends tab. 
+&lt;img alt="Image" src="https://lmanoilescu.github.io/Morris_and_Me/Images/Pasted image 20261214012213.png"&gt;
+Voyant generally had issues with cutting off numbers and texts without clear ways to know the exact number/text. Another example is with the most common words, when I reached four-digit commonalities, it was listed as 1..., or 2..., etc. Hovering over the number didn't show me what the number was, and writing this reflection, I still don't know how to know the exact number. Below is an example from the terms tab.&lt;img alt="Image" src="https://lmanoilescu.github.io/Morris_and_Me/Images/Pasted image 20261214012358.png"&gt;&lt;/p&gt;
+&lt;p&gt;In doing this project, I went back to look at my notes throughout the semester, and it was a big moment of realization for how far I've actually come. Four months ago, I could've never imagined writing my own code, or really doing any techy stuff on my own. I remember in one of our first classes, Dr. Graham mentioned that not-tech-savvy people don't really exist (or something along those lines), and it was about accessibility and the ability to try, fail, and try again. When I heard that, I remember internally scoffing, because &lt;em&gt;I&lt;/em&gt; was definitely one of those not-tech-savvy people. But now, four months later, having written my own code, having followed programminghistorian tutorials and found them.....&lt;em&gt;simple&lt;/em&gt;.....I've done so many things that I thought impossible for myself four months ago. More than any single tech skill, however, I think this course taught me how to navigate the internet, that digital tools are actually really cool, and digital literacy and safety in general. I know that I've mostly been talking about my struggles, and trust me, this class was a struggle, probably the hardest course I've ever taken in my life, but it was also really cool. Once you got the hang of things, it was really &lt;em&gt;fun&lt;/em&gt;. In this project specifically, after I finished all the coding parts, and it was just looking at and analyzing data in Voyant, I was having a really fun time.&lt;/p&gt;
+&lt;p&gt;This also got me thinking and reflecting on something else we touched on briefly a few times throughout the semester: accessibility. Coding is exclusive on purpose. Coding tutorials are not written for beginners, and if they are, it's for beginners with some level of technological background. Not for someone like the people in this class, including me, who struggled to open command prompt or print "hello world" at the beginning of the semester. A lot of this semester has felt like a massive uphill battle where very few things I engaged in were meant for me. Even the programminghistorian tutorials, which were intended for historians to read, were often far too complicated at the beginning of the semester, although some of them are just poorly written and complicated even now, or outdated and no longer working. When I was trying to troubleshoot issues I had with coding throughout this project, I often had to parse multiple blog posts, tutorials, and reddit posts until I found a solution that I could understand and actually apply. It makes sense for coders to have these internal communities with each other, but when a reddit post is just people posting snippets of code and saying "this should work," it's hard for me to understand why it works and apply to my code. Also, knowing the &lt;em&gt;why&lt;/em&gt; is what learning is about. Copy-pasting isn't a skill. All of this to say: I've learned a lot, and I feel like I've "won" some internal battle against the software developers in my head, even though I definitely still struggle a lot with coding, and can't follow a lot of tutorials on the internet. But I have a base level that I didn't four months ago, and normally, I'll come away with at least 10% understanding of whatever code I'm looking at, which is something that I'm genuinely proud of.&lt;/p&gt;
+&lt;p&gt;This leads me to the big lightbulb moment that I had early in the semester, and how it was the most true it's ever been when I was attempting this project. After four months of trying to learn how to code, I completely understand why they call coding languages &lt;em&gt;languages&lt;/em&gt;, because they absolutely are. Coding, and programming languages are very expansive, and every language is much more difficult than I expected it to be. Even if I have a "cheat sheet" of all the commands that I can do in a language, such as python, which I did this project it, it isn't necessarily helpful because I'm not able to tell what a command does just by looking at the words that make it up. Sometimes, even after reading a description of what it does, I still don't understand what it &lt;em&gt;really&lt;/em&gt; does. And even if I do understand what it does, I still don't understand how or when to use it. I discussed my issues with not knowing how to effective google for coding in the process section, but my inability to know what was possible felt like the biggest hurdle of this project. I just didn't know how to google how to do something, because I didn't know what I wanted to do. If I did know what I wanted to do, the way that I phrased my searches tended to output something that was slightly different to what I intended. I think this is because each coding language has LOTS of terms and things you can do with it, so if I'm googling something and I don't use the exact term that the language uses, I can't find accurate results. If I use a term that I thought accurately described the situation, but in this language means a different thing, then I still don't know what the correct term is. I just lacked the vocabulary to search better. It is literally a different language. I will google a word with X meaning in English, but it just, straight up, means something else in python, or java, or whatever. Dictionaries are hard to use because words don't always mean what I think they mean.&lt;/p&gt;
+&lt;p&gt;This realization came throughout this project, whenever I asked my partner, a software developer, for help or to check my work. He would often ask me why I was doing something a certain way, or suggest a different way to do things that he thought was easier, but I found very difficult. When I told him what I wanted to do, he just knew the tools available to do that, and knew how to structure/construct a script that did what I wanted without having to consult as much outside help as I had to consult. This meant that my scripts ended up more convoluted than they needed to be, but I'm still happy with them, because I made them myself. As an example, I learned what a loop was and what an f string was, and I just used those everywhere, because, even if convoluted, it worked, and it was what I knew. &lt;/p&gt;
+&lt;p&gt;The reason I bring up that story is because of a general philosophy about life that I've held for a long time. Your career, experience, and education don't just teach you the hard skills you need to do and succeed in life, but, more than that, teach you a way of going about life and problem solving. The way I approached problems, the tools that I had available to me and I knew of, and what I thought was possible was a complete different knowledge set and problem solving set than what I had built until that point. Even after completing this project, I still think like a historian, but I have a few more tools in my arsenal, as poorly as I may use them. &lt;/p&gt;
+&lt;p&gt;My final gripe is with Pelican, the service for turning my github repository into a website. It's not Pelican's fault, although there are some issues with the tutorial that I discuss in the process page, but rather my computer that is completely and utterly fucked. I don't say that lightly. My partner is a software engineer, I have multiple friends who work in software/IT, my father is a software architect, and my mother is a database administrator and works in IT. All of these people have, at various points in the past 5 years since I got this computer, told me that my shit is uniquely fucked in ways they have never seen before, and they don't know what is wrong with it. I don't know why. They don't know why. I think every piece of technology I touch might end up cursed. My computer should be up there with those million dollar math questions that have never been solved. To see the specific issues I encountered, you can look at the final step of my process section.&lt;/p&gt;
+&lt;p&gt;Ultimately, I felt like I really challenged myself, and I've come out stronger on the other side. Even though the amount of digital-ness/coding in this assignment is in the set-up, and most of the analysis is manual using a digital tool, I feel pretty proud of myself. I used a script to download and OCR the issues, which is something that would be tedious or impossible to do manually in the time that I had. Then, I dropped all of my results into Voyant, which gave me a lot of insights on mass amounts of data that I couldn't have achieved by hand, or, would've been tedious to the point of impossible. Then I took the visualizations and data that Voyan provided, and analyzed it myself. I'm not sure how fully this counts as a digital history project, as I am creating the project digitally, but am analyzing manually, but it's the most digital out of anything I've ever done, and I feel like I used my tools well.&lt;/p&gt;
+&lt;p&gt;Finally, I'll reflect on what I learned in this class and how I applied those concepts to this project as I was working through it. Two of the articles we discussed in class, &lt;a href="https://faculty.washington.edu/bmarwick/PDFs/Marwick_et_al_2017_SAA_Record_Sept.pdf"&gt;Open Science in Archaeology &lt;/a&gt;and &lt;a href="http://wcaleb.org/blog/open-notebook-history"&gt;Open Notebook History&lt;/a&gt;, greatly informed my decisions about how I wanted to write in this project in terms of accessibility and transparency, and also influenced me to pursue making a website rather than just uploading everything into a private github repository. The key takeaways I had from these readings was to consider the ways that my research was sustainable, reproducible, and replicable. I would like to think that the detailed nature of the notes I took during my process, as well as my reflections afterwards, would allow any researcher interested in these topics, or wanting to perform an analysis of their own periodicals, to reproduce what I've done. By uploading all of my scripts and other files from this project, I hope that this project is replicable. In many ways, I am hoping to embody what Caleb McDaniel discusses in Open Notebook history, saying that "It's true that one historian's trash is another historian's treasure. So, once I'm done with my treasure, I'll share my trash for those who might want it." McDaniel argues that, through inviting others to see our processes, it opens the possibility of new interpretations and opportunities for collaboration, which is something that I want to be a part of one day.&lt;/p&gt;
+&lt;p&gt;The question of sustainability is my biggest challenge. All digital things will die, that is an inevitability. Whether my website dies first, or the Morris Owner website stops being hosted, or Voyant as a tool is no longer supported, there will come a day that the tools used for this research disappear, and that this research, too, will die. There are internal ways that I can save what I've done, such as saving files to my computer and downloading Voyant on my desktop rather than using the browser application, but this means that my research will be accessible to me and me alone.&lt;/p&gt;
+&lt;p&gt;This leads me to the idea of &lt;a href="https://digitalhumanities.fas.harvard.edu/resources/sunsetting/"&gt;sunsetting&lt;/a&gt;, and what the death of a digital project can or should look like. This is a project where many of the digital aspects do not belong to me, and are things that I don't have control over, such as using Voyant, various online tutorials (like the programminghistorian, which already features many outdated and broken tutorials), and applying things like Google colab. For the following considerations of graceful degradation that the sunsetting article discusses, I will only be discussing them in regards to my website and research. &lt;/p&gt;
+&lt;p&gt;In looking at the characteristics of project candidates, my project fits them all: it will not re-enter an active creation phase (although I don't full rule this out as I think it could be useful for my thesis data), there is not a commitment to ongoing maintenance past a designated time, there are term-limited resources (time), and there is an audience that is expected to dwindle. This leads to three main considerations: technical considerations, loss of website functionality, and setting expectations for what digital maintenence must be upheld in the future. In the case of this project, I have all of my data and files internally, and, as selfish as it is to say, I will be able to continue using the research I have saved and downloaded even if my website eventually goes down. This means that the death of my website is of little concern to me once this course is over. I am a big fan of the idea of open research, transparency, and community building through digital spaces, however, I can't see myself dedicating more time to this project until next May or September at least, when the coursework portion of graduate school is over and a focus on writing my thesis can begin. Therefore issues of technical consideration and loss of website functionality are of little concern to me, which therefore means no digital maintenence is necessary.&lt;/p&gt;
+&lt;p&gt;In terms of sunsetting where this project can go intellectually and in the academy, this is a project that is deeply connected to the research that I am doing, and that I do want to eventually pursue in the future. As I discuss throughout this project what to do next and where this project can go, those are things that I want to follow through on myself at some point in the next year, depending on how my research and scheduling goes. I think that there really is a lot of potential here to do significant analysis of trends over time, not just in Morris Owner, but in other motoring/motorsport magazines as well. I feel very positive about what this research can do, and I hope that I will be able to use these tools again in the future on a larger corpus.&lt;/p&gt;
+&lt;p&gt;And with that, I say you: &lt;/p&gt;
+&lt;p&gt;&lt;img alt="Image" src="https://lmanoilescu.github.io/Morris_and_Me/Images/Pasted image 20261214012523.png"&gt;&lt;/p&gt;</content><category term="misc"/></entry></feed>

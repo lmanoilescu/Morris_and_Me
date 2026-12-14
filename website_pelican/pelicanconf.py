@@ -1,6 +1,6 @@
 AUTHOR = 'L. Manoilescu'
 SITENAME = 'Morris and Me'
-SITEURL = ""
+SITEURL = "https://lmanoilescu.github.io/Morris_and_Me"
 
 DELETE_OUTPUT_DIRECTORY = True
 PATH = "content"
