@@ -2,6 +2,7 @@ AUTHOR = 'L. Manoilescu'
 SITENAME = 'Morris and Me'
 SITEURL = ""
 
+DELETE_OUTPUT_DIRECTORY = True
 PATH = "content"
 
 TIMEZONE = 'America/Toronto'
@@ -15,18 +16,21 @@ TRANSLATION_FEED_ATOM = None
 AUTHOR_FEED_ATOM = None
 AUTHOR_FEED_RSS = None
 
+# Menu
+DISPLAY_CATEGORIES_ON_MENU = False
+MENUITEMS = (
+    ('Home', '/'),
+    ('Content Analysis', '/content_analysis'),
+    ('Process Notes', '/process_notes'),
+    ('Further Readings', '/further_readings'),
+    ('Unessay', '/unessay'),
+)
+
 # Blogroll
 LINKS = [
     ("Pelican", "https://getpelican.com/"),
     ("Python.org", "https://www.python.org/"),
     ("Jinja2", "https://palletsprojects.com/p/jinja/"),
-    ("You can modify those links in your config file", "#"),
-]
-
-# Social widget
-SOCIAL = [
-    ("You can add links in your config file", "#"),
-    ("Another social link", "#"),
 ]
 
 DEFAULT_PAGINATION = False
