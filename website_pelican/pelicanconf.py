@@ -19,11 +19,11 @@ AUTHOR_FEED_RSS = None
 # Menu
 DISPLAY_CATEGORIES_ON_MENU = False
 MENUITEMS = (
-    ('Home', '/'),
-    ('Content Analysis', '/content_analysis'),
-    ('Process Notes', '/process_notes'),
-    ('Further Readings', '/further_readings'),
-    ('Unessay', '/unessay'),
+    ('Home', './'),
+    ('Content Analysis', './content_analysis'),
+    ('Process Notes', './process_notes'),
+    ('Further Readings', './further_readings'),
+    ('Unessay', './unessay'),
 )
 
 # Blogroll
