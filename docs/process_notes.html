@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="english">
+        <head>
+                        <meta charset="utf-8" />
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                        <meta name="generator" content="Pelican" />
+                        <title>Process Notes</title>
+                        <link rel="stylesheet" href="/theme/css/main.css" />
+    <meta name="description" content="These are an edited and more formalized version of my process notes from my experience with this project. There are four sections: pre-project..." />
+        </head>
+
+        <body id="index" class="home">
+                <header id="banner" class="body">
+                        <h1><a href="/">Morris and Me</a></h1>
+                        <nav><ul>
+                                        <li><a href="/">Home</a></li>
+                                        <li><a href="/content_analysis">Content Analysis</a></li>
+                                        <li><a href="/process_notes">Process Notes</a></li>
+                                        <li><a href="/further_readings">Further Readings</a></li>
+                                        <li><a href="/unessay">Unessay</a></li>
+                        </ul></nav>
+                </header><!-- /#banner -->
+  <section id="content" class="body">
+    <article>
+      <header>
+        <h1 class="entry-title">
+          <a href="/process_notes" rel="bookmark"
+             title="Permalink to Process Notes">Process Notes</a></h1>
+      </header>
+
+      <div class="entry-content">
+<footer class="post-info">
+        <abbr class="published" title="2026-12-14T14:25:00-05:00">
+                Published: Mon 14 December 2026
+        </abbr>
+
+                <address class="vcard author">
+                        By                                 <a class="url fn" href="/author/l-manoilescu.html">L. Manoilescu</a>
+                </address>
+        <p>In <a href="/category/misc.html">misc</a>.</p>
+        
+</footer><!-- /.post-info -->        <p>These are an edited and more formalized version of my process notes from my experience with this project. There are four sections: pre-project planning, the plan, the process, and what's next. The first three sections are near-identical copies of my notes throughout the process of planning and doing, just cleaned up and made more legible to read for someone who is not me. The final section is written after completing the process. It is not necessary to read the contents of this page, however, I strongly recommend reading the "What's Next?" section at the end.</p>
+<h2>Pre-Project Planning</h2>
+<p>These are the notes for the plans that I had before attempting to begin this tutorial, please note that many of these ideas did not end up panning out in the final project. Reflections can be found in the unessay.</p>
+<p>The Plan:
+- Take the PDFs which have no OCR from the Morris Owner website
+- Use the Google colab that Dr. Graham sent me to convert it into .md files
+- Create an ordered data set using the Jon Crump programminghistorian tutorial
+    - Goal: an ordered data set with issue: year, issue: month, total words, individual word occurrences
+- Turn this data into visualizations in some way
+- Write a .md file and use Jekyll or Pelican to turn it into a website
+- Then: is it possible to draw any useful trends from the data? What types of analysis can I perform?
+- Considerations: During our Nov. 5 class, we talked about how we want our metrics to work and to support the stories we want to tell, so I am thinking a lot about how to display relationships and what structures I want to use</p>
+<p>Goals:
+- I want to look at geographical change over time
+    - Morris Owner is a British magazine, does it start in Britain and expand more internationally over time?
+    - How will I go about doing this?
+        - Manually searching for X terms?
+        - What am I looking for to indicate geographic change? Countries mentioned? Brands? City names?
+            - If I'm searching for country names, how will I do that? Eg. Germany, German, Germanic, etc.
+        - Pulling lists of car brands, countries, etc from the internet and using that, but there are still issues. Eg. Morris no longer exists as a company, if I pulled a list from the website, what brands would it include?
+- Looking at speed limits?
+    - How increasing speed limits reflects advancing technology and motorcars that go faster, as well as more intensive car infrastructure.
+- Could I write a program that could output page numbers of where mentions of women/lady/girl/female occur?</p>
+<p>Concerns/Questions:
+- When setting out what I want to do, what is better to automate, and what is more efficient to do manually? Where can I not do things by hand?</p>
+<h2>THE PLAN.</h2>
+<h3>Step 1: Acquiring my dataset</h3>
+<ul>
+<li>Get the files from Morris Owner downloaded on my computer</li>
+<li>I want to do a 20 year analysis of Morris Owner from 1925-1945, covering the interwar period until the end of the Second World War. <ul>
+<li>I know from secondary research that WWII was a significant moment for the expansion of motoring accessibility and infrastructure, so this is a fruitful time to analyze.</li>
+<li>Why these years: Morris Owner ran from 1924-1947, but the first and final two years are missing a lot of issues, so I think it's better to use 1925-1945 because it has a fuller dataset.</li>
+</ul>
+</li>
+<li>POSSIBLE METHOD: writing a script to download the files instead of manually doing it<ul>
+<li>Taking a look at the URLs for each file, they are all very similar. Eg.  morris-archive.co.uk/F-L-I-P/MO1933_01.html vs https://morris-archive.co.uk/F-L-I-P/MO1933_02.html .</li>
+</ul>
+</li>
+</ul>
+<h3>Step 2: OCRing my files</h3>
+<ul>
+<li>The basis of this will be the colab notebook that Dr. Graham sent me.</li>
+<li>The code from this notebook seems to do one image at a time. The January 1925 file has 62 images. I might want to try doing something like this and modifying the code to do mass amounts of data at once, because the easiest way to do things seems like downloading all 252 issues (21 years, 12 issues a year) and then embedding that somehow with the code to allow the code to just do stuff to those files.</li>
+</ul>
+<h3>Step 3: Check the data: is it good/clean, or do I need to do something to it?</h3>
+<ul>
+<li>Things like images, what happens to them and do I care?</li>
+<li>What do I want to keep and filter out?</li>
+</ul>
+<h3>Step 4: Throw Everything into Mallet</h3>
+<h3>Step 5: Cursory Analysis of Mallet Output, Deciding How to Move Forward</h3>
+<ul>
+<li>On top of searching for the most common words, I also want to look for specific words.</li>
+<li>Is this something that is possible to do in Mallet or do I need to use a different program to do this?</li>
+</ul>
+<h3>Step 6: Analyze the Data</h3>
+<ul>
+<li>I need to decide how I want to visualize the data</li>
+<li>Right now, pre-analysis, I am thinking of NodeGoat or Voyant</li>
+<li>Basically, analyze the data and see what methods are available and viable for me to visualize the data in ways that tell/show us something that matters</li>
+</ul>
+<h3>Step 7: Visualize the Data as Decided by Step 6</h3>
+<h3>Step 8: Analyze the Visualizations</h3>
+<h3>Step 9: Make the .md File for the Website</h3>
+<h3>Step 10: Make Website</h3>
+<h3>Step 11: Submit</h3>
+<h2>The Process Begins...</h2>
+<p>(editing Laura: these notes are NOT a tutorial, as throughout you will see me encounter problems, do things wrong, and go back and fix things. These are just the process notes from as I was actively thinking through and figuring out what I wanted to do and how I wanted to do it)</p>
+<p>Goal: write a script to download everything I need from Morris Owner
+- I feel like this will be similar to stuff we did in class re: brute forcing APIs?</p>
+<p>I have vscode downloaded on my PC already, so I will be using vscode as my medium because everything can stay on my PC in it's neat little folder, which I prefer &gt; giving everything to Google.</p>
+<h3>Step 1: Make a Folder</h3>
+<ul>
+<li>I didn't use the website that Martha showed us, but I took the idea of formatting my folders ahead of time and applied it here</li>
+<li>I made a folder on my desktop called HIST5706_Experiment</li>
+<li>Inside of that folder, the following folders exist:<ul>
+<li>morris_pdfs - the PDFs of the Morris Owner magazines that I downloaded from https://morris-archive.co.uk/m_owner.html</li>
+<li>morris_images - the PDFs from above converted into images using the script that Dr. Graham gave me (note. this script seems to only do one image at a time, so I will TRY to edit it in order to do all the files of multiple images at once)</li>
+<li>morris_ocr - the .md files that the OCR creates from the images using the script from above</li>
+<li>scripts - all the scripts I will be using during this experiment</li>
+<li>website_md - the .md file that will become my website</li>
+<li>website - the actual code for the website/making it exist using Pelican</li>
+<li>notes - all my notes while doing the experiment, which I want to eventually make a tab on my website, or at least my github if no where else (editing Laura here: this page/document that you're reading right now are my notes!)</li>
+<li>README.md - a readme :)<ul>
+<li>will contain: a link to my website, a title, a description, and a copy of what folder is</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3>Step 2: Start My Scripts</h3>
+<ul>
+<li>I made a new file in my scripts folder named morris_download.py</li>
+<li>When I added the .py extension to the file name in vscode, a little pop-up on my screen asked if I wanted to download python, I hit yes and it auto-downloaded.</li>
+<li>I am using python for three reasons:<ul>
+<li>(1) the script Dr. Graham gave me for OCRing is in python, so it seems best to stick to the language that the bulk of my work will be in</li>
+<li>(2) a lot of the stuff we've done in class is python, so it's what I'm most familiar with</li>
+<li>(3) python is very popular so I think it will be easy to find tutorials and other help online if I need it</li>
+</ul>
+</li>
+</ul>
+<h3>Step 3: Write the Script for Downloading Files</h3>
+<ul>
+<li>Step 3.1: google how to mass download stuff based on URLs<ul>
+<li>I found this article which seems the most approachable: https://medium.com/data-science/use-python-to-download-multiple-files-or-urls-in-parallel-1759da9d6535<ul>
+<li>Issues with this article: this guy is only downloading four articles so he just puts the four URLs into a list and then downloads off that list (I think?). I want to download 252 articles that have very similar URLs, so I am not interested in inputting every URL manually, because at that point I should just download the manually too cause it would be a similar amount of time. I think even writing this code is gonna take longer than manually downloading things, but I also feel like I should come out of a coding class having written at least one piece of code myself (INITIATIVE!)</li>
+</ul>
+</li>
+<li>Because this seemed to be a major issue before starting, I set off back to my original search query and found this: https://stackoverflow.com/questions/47489456/downloading-list-of-urls-files-using-loop-python<ul>
+<li>Based on the reply this guy got of adding n+1, it seemed to be better suited to my needs</li>
+</ul>
+</li>
+<li>My basic understanding:<ul>
+<li>Example URL: https://morris-archive.co.uk/F-L-I-P/MO1933_02.html</li>
+<li>I want a type of loop that, if it finds thing X, it does the thing then moves on to step two in the loop</li>
+<li>Eg. I'm starting in 1925, so I want to download 1925_01, then 1925_02, etc., until 12, and then repeat as a loop to do the same thing for 1926</li>
+<li>Not sure how to go about doing this</li>
+<li>Instead of looping 1-12 I loop 25-45 then at each year I download months 1-12?</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Step 3.2: Just Start Writing Shit<ul>
+<li>Throwing code against a wall, what I've done: I have a loop inside a loop that loops through years, and within that year loop, I loop through months and download everything<ul>
+<li>To get a better sense, I returned to the DHcode website from the start of the semester, but I didn't find it majorly helpful for what I'm trying to do here, although there is a module on writing loops which was nice</li>
+</ul>
+</li>
+<li>Issue: I don't know how to effectively google search? I'm searching things, but the output isn't necessarily what I want, and I think part of that is I just don't really know what I want to do or how I want to do it because I don't know what tools I have or what is possible.<ul>
+<li>Eg. I googled how to loop through a list of numbers in python, which, turns out, is not what I want.</li>
+<li>I don't want a list of 1-12, I want to apply those numbers to some type of list that I do not yet now.</li>
+</ul>
+</li>
+<li>I googled "for loops python" and just clicked the w3schools link, which feels official to me because it has popped every time, but i don't know if it's actually official<ul>
+<li>https://www.w3schools.com/python/python_for_loops.asp</li>
+</ul>
+</li>
+<li>For Loops: after reading the above link, I slapped this into vscode:</li>
+<li><img alt="Image" src="Images/Pasted%20image%2020261209094645.png"><ul>
+<li>For every year in the range of 25-46, then for every month in the range of 1-13, I want it to download</li>
+<li>Year and month are variables, and the range is set to one number higher than what I want because of the way python works: it will go up to by not including the second number in the range</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Step 3.3: figure out how to get the Morris website into my code/give it a URL<ul>
+<li>I have a URL that I want to change slightly and then download something from each link</li>
+<li>So basically, instead of giving it the URL I need to make a URL using the year and the month, because those are the only parts that change</li>
+</ul>
+</li>
+<li>Step 3.4<ul>
+<li>(1) rethink my life</li>
+<li>(2) cry</li>
+<li>(3) panic</li>
+<li>(4) google "making a changing URL python"<ul>
+<li>Basically everything said to use F strings, so I found the w3 article on python string formatting</li>
+<li>F strings: allow me to format parts of a string by putting F in front of it, and use {} to contain shit</li>
+<li>w3 example: <ul>
+<li>price = 59 </li>
+<li>txt = f"The price is {price} dollars"</li>
+<li>print(txt)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Applying this to my dataset, VOILA: <ul>
+<li>url = f"https://morris-archive.co.uk/F-L-I-P/MO19{year}_{month}.html"</li>
+</ul>
+</li>
+<li>(5) FREAK THE FUCK OUT BECAUSE IT WORKED</li>
+<li>(6) confess you actually lied because it didnt work</li>
+</ul>
+</li>
+<li>Step 3.5: make single digit months work<ul>
+<li>Step 3.5.1: Show your progress to your partner in a moment of pride, where they proceed to crush your dreams by informing you that the link you are working with is the link to VIEW the files, not DOWNLOAD them</li>
+<li>Step 3.5.2: Try Again.</li>
+<li>The link for downloading is: https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_4_5/MO1945_10.pdf<ul>
+<li>It is very similar, it just has a .pdf at the end, and it has the year in two locations, one of which it is separated by underscores</li>
+</ul>
+</li>
+<li>Attempt to do another loop by adding a variable year 2 with the range (2_5,4_5)<ul>
+<li>This did not work</li>
+</ul>
+</li>
+<li>My convoluted solution: split the loop up by decade, one loop for the 20s, one for the 30s, and one for the 40s</li>
+<li>What I have:
+<code>python
+for year in range(1,10)
+    for year2 in range(1,10)
+        for month in range(01,13)
+            url = f"https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_2_{year2}/MO192{year}_{month}.pdf"
+            print(url)
+for year in range(1,10)
+    for year2 in range(1,10)
+        for month in range(01,13)
+            url = f"https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_3_{year2}/MO192{year}_{month}.pdf"
+            print(url)
+for year in range(1,10)
+    for year2 in range(1,10)
+        for month in range(01,13)
+            url = f"https://morris-archive.co.uk/F-L-I-P/pflip/PDFS/OWNER/1_9_4_{year2}/MO192{year}_{month}.pdf"
+            print(url)</code></li>
+</ul>
+</li>
+<li>Step 3.5<ul>
+<li>Step 3.5.2</li>
+<li>This didn't work: <img alt="Image" src="Images/Pasted%20image%2020261209103439.png"></li>
+<li>I changed to just use {year} for both times the year occurs, added colons which I forgot (editing Laura: the colons kicked my ass), and removed the 0 in 01, as python doesn't allow integers to begin with 0</li>
+<li>It worked!
+<img alt="Image" src="Images/Pasted%20image%2020261209103911.png"></li>
+</ul>
+</li>
+<li>Now to FINALLY fix single-digit months:<ul>
+<li>My convoluted solution part two: add another loop, one for single and one for double digit months, which looks like this:
+<img alt="Image" src="Images/Pasted%20image%2020261209104437.png"></li>
+<li>AND IT WORKED!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!</li>
+</ul>
+</li>
+</ul>
+<h3>Step 4: Getting Downloaded Files into My Folder</h3>
+<ul>
+<li>Considerations: how do I tell it where to download stuff to, and I also want to be able to name the files that I am downloading</li>
+<li>Google how to download files from URL python</li>
+<li>Solution:  https://realpython.com/python-download-file-from-url/  and using f-strings to name files, the way that I did to download files
+<img alt="Image" src="Images/Pasted%20image%2020261209111620.png"></li>
+<li>IT WORKEEEEDDDDDDDDDDDDDDD</li>
+<li>(note: this screenshot is from before I fixed a minor error of writing the correct decade, it originally gave an error but once I fixed it by setting my 1920s loop to begin from 1925 it worked)</li>
+<li>Issue: the March 1927 issue is missing, so my code crashes whenever it gets to March 1927</li>
+<li>Solution: a try-except: tells the code to TRY to do something, but if it can't then to output something else instead, in my case, a message telling me what issue did not download using the print() command</li>
+<li>Now my sections look like this (note: this screenshot forgot the f in front of the except statement, I added the f before I actually ran it):
+<img alt="Image" src="Images/Pasted%20image%2020261209113111.png"></li>
+<li>Minor issue: it skipped 1930 because I started from 1 and not 0, and I forgot to format the months correctly for the 1930s and 40s</li>
+<li>After all the corrections, this is what my code looked like:
+<img alt="Image" src="Images/Pasted%20image%2020261209114129.png"></li>
+<li>This worked! Everything except the missing issue was successfully downloaded!</li>
+<li>It downloaded directly into my 5706 folder instead of my downloads folder because I forgot to set it up, but I just manually moved them over.</li>
+<li>Time taken from the first line of code written to getting working code: 2 hours and 51 minutes</li>
+<li>I now have 251 issues, because of the missing issue</li>
+</ul>
+<h3>Step 5: Turning PDFs into Images</h3>
+<ul>
+<li>The colab notebook Dr. Graham sent me OCRs images, not PDFs like I have right now</li>
+<li>The notebook only OCRs one page at a time, which, for 251 issues that are around 60 pages each, seems like an absolute nightmare, so I want to automate this somehow. </li>
+<li>Preliminary thoughts: I want to split it into two sections, one for turning PDFs into images, and one for OCRing those images</li>
+<li>Step 5.1: make a new script in my scripts folder called morris_image_conversion.py and populate it with my code</li>
+<li>This is the base code that I'll be modifying
+<img alt="Image" src="Images/Pasted%20image%2020261209124933.png"></li>
+<li>Step 5.1.1: Install pypdfium as instructed in the colab<ul>
+<li>I had to do this by launching vscode as administrator, or else it wouldn't work</li>
+</ul>
+</li>
+<li>Step 5.1.2: I now want to loop through all the files that I downloaded in Step 4, turn all of the pages in each of those files into images using pdfium, then save those photos into my morris_images folder</li>
+<li>I also used this step to rename the month from 01 to 1 to make things easier for the future</li>
+<li>My code looks like this now:<img alt="Image" src="Images/Pasted%20image%2020261209131339.png"></li>
+<li>I ran this and it worked! It printed the name of every file that I got in Step 4.</li>
+<li>Next, I want to load the documents using code from the colab:<ul>
+<li>pdf = pdfium.PdfDocument(filename)</li>
+</ul>
+</li>
+<li>I ran into errors because of the missing March 1927 issue, so I added a try except just like the previous section, and now it looks like this<img alt="Image" src="Images/Pasted%20image%2020261209132148.png"></li>
+<li>This worked without errors! It didn't do anything because all I asked it to do was call the files.</li>
+<li>Now I want to loop through all the pages of each file, so I will use this code from the colab as a base</li>
+<li><img alt="Image" src="Images/Pasted%20image%2020261209132415.png"></li>
+<li>This is what my full code now looks like, with comments explaining what I'm doing<img alt="Image" src="Images/Pasted%20image%2020261209133755.png"></li>
+<li>There were a lot of errors........</li>
+<li>The issue: it was trying to save items to a folder that doesn't exist</li>
+<li>There needs to be 251 folders because there are 251 magazine issues, and I don't want to do that by hand, so I used this tutorial: https://stackoverflow.com/questions/273192/how-do-i-create-a-directory-and-any-missing-parent-directories</li>
+<li>I added the following to my try statements:<ul>
+<li>Path(f"morris_images\MORRIS_19{year_{month}.mkdir(parents=True, exist_ok=True) <ul>
+<li>There's a second curly bracket after the word year, however Obsidian automatically makes everything italicized if I add it in due to the underscore after it so I have left it out.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Running that code made all the folders but the folders are empty</li>
+<li>Step 5.2: Fix Everything</li>
+<li><img alt="Image" src="Images/Pasted%20image%2020261209134532.png"></li>
+<li>This troubleshooting process took a very long time and involved making many small, small changes. The solution, however, was very large. I forgot to pip install pillow............</li>
+<li>After some more troubleshooting of small issues (removing slashes at weird spots), it finally worked, and this is what it looked like.<img alt="Image" src="Images/Pasted%20image%2020261209140014.png"></li>
+<li>It worked!</li>
+<li>It took 24 minutes to convert all the PDFs into images.</li>
+<li>I now have a file called morris_images that looks like this:
+<img alt="Image" src="Images/Pasted%20image%2020261209142507.png"></li>
+<li>Inside these folders, it looks like this.
+<img alt="Image" src="Images/Pasted%20image%2020261209142527.png"></li>
+</ul>
+<h3>Step 6: OCR the Images</h3>
+<ul>
+<li>I will be using the colab notebook as a base again</li>
+<li>I created a new file in the scripts folder titled morris_ocr_script.py</li>
+<li>I started by importing the five things from the top of the colab notebook (glob, os, gc, torch, and PIL Image)</li>
+<li>I already made the folder I want the transcriptions to go in in the pre-step procedure, so instead of creating an output directory I just set the output directory to morris_ocr, the file I already created</li>
+<li>The colab notebook looks at multiple files in the same folder, I want to look at all the files in all the folders, so I need to make another loop</li>
+<li>This is what my code looks like, it is very similar to colab, the changes are: I didn't have to make a directory because I already have one, I made a loop because I have multiple folders, and I used the pynative website (https://pynative.com/python-glob/) to globglob sort instead of the colab sorting because my files are named differently. I also changed the names of variables to something that made more sense to me.</li>
+<li>It ran correctly and told me how many pages are in each issue. I double checked some of these results just to make sure it was correct, and it was. </li>
+</ul>
+<p><img alt="Image" src="Images/Pasted%20image%2020261209165712.png"></p>
+<ul>
+<li>Now I have to actually OCR the images.</li>
+<li>Using the colab as a base, this is what my code looks like:<img alt="Image" src="Images/Pasted%20image%2020261209171850.png"></li>
+<li>Pros: It worked!</li>
+<li>Cons: <img alt="Image" src="Images/Pasted%20image%2020261212192108.png"></li>
+<li>IT IS SO SLOW. SO SO SLOW.</li>
+<li>The first page took 10 minutes to OCR, the next few pages took around 7 minutes each. On the eighth page of the first volume, it ran for about 30 minutes and without doing anything so I just killed the program.</li>
+<li>I tried to put all my code in a colab, which was able to actually OCR stuff (it wasn't as slow), but it still took around 90 minutes to OCR one issue of the magazine.</li>
+<li>I have 251 issues.</li>
+</ul>
+<h3>Step 7: Reevaluate</h3>
+<ul>
+<li>I did not have the time to wait for the 15 days/376.5 hours it would take to OCR all of the volumes, this meant I had to reevaluate what I was going to do.</li>
+<li>I sent my code to my partner, who has a better computer than I do, and asked him to run it on his PC.<ul>
+<li>Why not colab?<ul>
+<li>Colab has a maximum runtime, which means that I wouldn't be able to leave it running overnight, or while I'm at work or school, which vastly reduces the amount of time it can OCR.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>It took my partner's computer around 30 minutes per issue to OCR. This is faster, although still not amazing, but will allow me to work with more magazine issues than I would otherwise have.</li>
+<li>I've instead chosen to evaluate 21 issues instead of the 251. Using his PC, I OCR-ed the January issue of each year from 1925-1945.<ul>
+<li>This time range will allow for some analysis of change over time, but each issue is not fully representative of the full year. In a full project in which the timeline is longer and you were to be aware of the time constraints earlier, I encourage a full analysis, but that is just not possible for this assignment.</li>
+<li>The data will be skewed towards certain topics as a result of this, but this will be discussed further on the analysis page.</li>
+</ul>
+</li>
+</ul>
+<h3>Step 8: Mallet</h3>
+<ul>
+<li>Mallet is the first program that I will use to attempt to analyze the data, as I now have .md files for 21 issues of the magazine. </li>
+<li>Step 7.1: installing mallet<ul>
+<li>I used the programminghistorian module for installing and using mallet: https://programminghistorian.org/en/lessons/topic-modeling-and-mallet</li>
+<li>I followed the download instructions and it was largely very simple, the only difference is that I believe Windows has since been updated so the "System and Security" section of the Windows control panel has been renamed to just "System," but the contents are the same</li>
+<li>As a separate note, this was the easiest to follow programminghistorian that I have encountered so far.</li>
+</ul>
+</li>
+<li>Step 7.2: importing my data to mallet<ul>
+<li>I followed the programminghistorian tutorial again to do this</li>
+<li>I made a folder in mallet called test_morris_data, and I copied and renamed my 1925 OCR file to TEST_MORRIS_TRANSCRIPTION_1925_1.txt (note that I also changed the file from a .md to .txt by just renaming the last characters/changing the extension), and put it in that folder. </li>
+<li>I started with a smaller sample size just to test out how mallet worked.</li>
+</ul>
+</li>
+<li>Step 7.3: do something with the data<ul>
+<li>I cd-ed over to the test_morris_data in the command prompt, again following the tutorial about how to move around in mallet</li>
+<li>I followed the "Your first topic model" section of the tutorial but replaced the word tutorial.mallet with test_morris_data<ul>
+<li>This didn't work, that was because the tutorial.mallet was the OUTPUT of the command I was trying to do, and the test_morris_data was my INPUT data</li>
+</ul>
+</li>
+<li>I did this command next, as outlined in the tutorial: bin\mallet import-dir --input test_morris_data --output test2_morris_data --keep-sequence --remove-stopwords<ul>
+<li>this created a file called test2_morris_data, which would be the output location for what I did</li>
+</ul>
+</li>
+<li>Then, to do something with my data, you need to train topics, so I entered this: bin\mallet train-topics  --input test2_morris_data<ul>
+<li>This used the output folder than I created in the previous step as my input to train topics</li>
+</ul>
+</li>
+<li>It looked like this<img alt="Image" src="Images/Pasted%20image%2020261210100212.png"></li>
+<li>I then entered this command from the tutorial, replacing filenames with my filenames: bin\mallet train-topics  --input test2_morris_data --num-topics 20 --output-state topic-state.gz --output-topic-keys test2_morris_output_file.txt --output-doc-topics tutorial_compostion.txt</li>
+<li>This is what my directory now looks like:<img alt="Image" src="Images/Pasted%20image%2020261210100414.png"></li>
+<li>Step 7.4: do something with the data<ul>
+<li>For transparency, everything from this point onwards is done after the end-of-term meeting at Irene's, including all of the other files on this website.</li>
+<li>Now that I understood how to use mallet, I want to put all of my data in.</li>
+<li>In the mallet folder, I made a new folder called morris_data and put a copy of all my OCR-ed issues into it (I kept the originals in my original 5706 folder)</li>
+<li>I entered this command: bin\mallet import-dir --input morris_data --output morris_output --keep-sequence --remove-stopwords</li>
+<li>This made a new file in my directory called morris_output</li>
+<li>Then I entered this command, based on the tutorial: bin\mallet train-topics --input morris_output --num-topics 20 --optimize-interval 20 --output-state topic-state.gz --output-topic-keys morris_data_file.txt --output-doc-topics morris_data_composition.txt<ul>
+<li>This opens my morris_output file, trains mallet to find 20 topics, outputs every word in my corpus into a compressed .gz file, outputs a text document showing me what the top key words are for each topic, and then outputs a text file indicating the breakdown, by percentage, of each topic; the optimize-interval is just to get better topics</li>
+</ul>
+</li>
+<li>The results of this still seemed somewhat gibberish-y, so I found an online mallet article which mentioned that I can use num-iterations to do more iterations which will create better results, and the default is 1000. I re-entered the same command as above but I added --num-iterations 2000 this time, and it looked like this:<img alt="Image" src="Images/Pasted%20image%2020261212140701.png"></li>
+<li>It also gave me a spreadsheet that looked like this, showing the weight of each topic.<img alt="Image" src="Images/Pasted%20image%2020261212140537.png"></li>
+<li>These results were still somewhat gibberish-y to me, and I want to filter out certain words because it doesn't yet feel like the results are helpful, although it is better than previous iterations.</li>
+<li>Ultimately, due to difficulty with interpreting mallet results, I decided to switch tools.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3>Step 9: Voyant</h3>
+<ul>
+<li>https://voyant-tools.org/</li>
+<li>Mallet didn't seem to be the most useful to me, it didn't have many simple ways to create visualizations, and I had trouble sorting out the filters, so I'm now moving onto Voyant, which is, on all accounts, much more user-friendly.</li>
+<li>I first tried to import my files, but they have to be .txts, so I just made a copy of all of them and changed the extension from .md to .txt, and put them into a new folder I made in HIST5706 called morris_ocr_txt</li>
+<li>Issue: thinking about what words I want to filter out, and Morris is a hard one<ul>
+<li>Morris is the name of the magazine but also a car company, and I don't think any search of the word Morris will be representative because the name of the magazine will appear too much, although it does feel bad to filter out because it is almost certainly the most discussed car company.</li>
+</ul>
+</li>
+<li>Note: it would be quite interesting to model these results with a magazine like Autocar, which covers a wide period of time. Our range here is 1925-1945, but the first big "boon" in car development and accessibility comes with the First World War, so Morris Owner doesn't cover that period. Autocar began in 1896, two years after the invention of the motorcar (or, the first internal combustion engined motorcar), and covers a wider breadth and more periods of intense innovation.</li>
+<li>Now that I've renamed everything, I uploaded all 21 issues to Voyant, and it popped up with this.<img alt="Image" src="Images/Pasted%20image%2020261212141759.png"></li>
+<li>Why wasn't I using this the whole time...</li>
+<li>I now want to remove certain words. The stoplist was set to auto, so I kept that auto and edited it to add some of my own stop words:<ul>
+<li>morris, archive, png, image, january, owner, contd, text, td, tr, time, div, side, make, course, used, just, image_1, quite, way, day, left, right, like, years, use, mr, said, end, year, hand, run, running, far, days, place, necessary, know, th, say, number, round, case, high, possible, fact, near, point, seen, away, taken, having, position, matter, present, set, come, half, recently, second, head, means, known, align, order, times, think, hill, open, main, let, given, ago, image_2, months, hour, shall, came, really, center</li>
+<li>I found these words by going to the "Terms" tab on the top left, and browsing through the top terms, filtering out anything that I thought wasn't a representative or significant word within the top 200~ or so words</li>
+<li>After filtering, this was the result:<img alt="Image" src="Images/Pasted%20image%2020261212195230.png"></li>
+<li>This was another random generation of those terms which I prefer because there are more horizontal words, and I also really liked the placement of man right above the word motorists in the top middle.<img alt="Image" src="Images/Pasted%20image%2020261212150624.png"></li>
+</ul>
+</li>
+<li>Now my data is set!</li>
+</ul>
+<h3>Step 10: Making a Website with Pelican</h3>
+<ul>
+<li>After I completed all of my writing, I set out to use Pelican to turn my github repository into a website, following this link: https://docs.getpelican.com/en/latest/install.html</li>
+<li>Pelican appears to be a website intended for people familiar with coding already, as step 1 just gives us a line of code without telling us where to put it.</li>
+<li>I opened my terminal /command prompt and entered: python3 -m pip install --user "pelican[markdown]"<ul>
+<li>This didn't work, so I retried the same command but just python instead of python3, and it worked.</li>
+</ul>
+</li>
+<li>Then I cd-ed over to my HIST5706 folder I made at the start. In this folder I had a folder called website_md. I dropped one of the OCR .md files in there to test it out.</li>
+<li>Issue: Pelican has a making folders system, but I already formatted and made folders for my work</li>
+<li>Issue: the next step is to type pelican-quickstart into the command prompt, it does not work and says it is not recognized as a command. I tried again with python at the start, because this was the solution to the same issue with mallet, and it said no such file or directory existed.</li>
+<li>Did some troubleshooting with my partner. After trying to download pelican in command prompt, Windows powershell, and vscode, pelican never downloaded.<ul>
+<li>I looked in my scripts folder for python, and pelican wasn't there, but whenever I tried to download pelican, it said it already existed.</li>
+</ul>
+</li>
+<li>Man.
+<img alt="Image" src="Images/Pasted%20image%2020261213210600.png">
+(not my image)</li>
+<li>I asked my partner to try it on his Windows PC, and all the steps just successfully worked. I'm not sure why they don't work on mine. This is what happens when I run pelican-quick-start</li>
+<li><img alt="Image" src="Images/Pasted%20image%2020261213212240.png"></li>
+<li>When I pip install pelican[markdown], however, it says everything is already installed. I don't know what to do at this point.<img alt="Image" src="Images/Pasted%20image%2020261213212332.png"></li>
+<li>I did pip uninstall pelican and then entered this command: python -m pip install "pelican[markdown]"<ul>
+<li>It told me everything was already installed. What.</li>
+</ul>
+</li>
+<li>I did that exact command but did python -m pip uninstall "pelican[markdown]" then did the install command again, and it finally installed.</li>
+<li>I did pelican-quickstart again and it didn't work. This EXACT process worked on my partner's PC.<img alt="Image" src="Images/Pasted%20image%2020261213213003.png"></li>
+<li>This is what pelican-quickstart looks like for him:<img alt="Image" src="Images/Pasted%20image%2020261213213403.png"></li>
+<li>I am going to install the newest version of python because I have 3.11 and 3.15 is out. <ul>
+<li>Oh my god 3.11 won't uninstall. If I press uninstall in the Windows add/remove programs it just does nothing.</li>
+</ul>
+</li>
+<li>Typing python --version tells me my python is 3.11 even though I've downloaded 3.15, but typing py --version tells me 3.15. So, everywhere it tells me to type python, I will type py instead, such as: py -m pip install "pelican[markdown]"</li>
+<li>It worked!</li>
+<li>I kept following the instructions from this: https://docs.getpelican.com/en/latest/quickstart.html</li>
+<li>My website now looks like this:<img alt="Image" src="Images/Pasted%20image%2020261213214817.png"></li>
+</ul>
+<h2>What Next?</h2>
+<ul>
+<li>This project has transformed from an in-depth analysis of the Morris Owner magazine data into something more of a tutorial on how to perform your own analysis using the tools that I did, with some of my analysis at the end. A bit of a hybrid--50% tutorial, 50% analysis.</li>
+<li>Although I doubt anyone who does not personally know me will ever read this, I think that a lot of what I did here could be valuable and useful to other people, and so each section is written with an assumption that the reader does not know how to use the tools that I am discussing, and that they are interested in doing their own digital history, working with the same corpus that I am, or doing motorsport history.</li>
+<li>For this specific project, the next steps would be to OCR the remaining 230 issues of Morris Owner that we downloaded earlier, or go on to download the available issues from years that I did not include in my scope.</li>
+</ul>
+      </div><!-- /.entry-content -->
+
+    </article>
+  </section>
+                <section id="extras" class="body">
+                                <div class="blogroll">
+                                        <h2>links</h2>
+                                        <ul>
+                                                        <li><a href="https://getpelican.com/">Pelican</a></li>
+                                                        <li><a href="https://www.python.org/">Python.org</a></li>
+                                                        <li><a href="https://palletsprojects.com/p/jinja/">Jinja2</a></li>
+                                        </ul>
+                                </div><!-- /.blogroll -->
+                </section><!-- /#extras -->
+
+                <footer id="contentinfo" class="body">
+                        <address id="about" class="vcard body">
+                                Proudly powered by <a rel="nofollow" href="https://getpelican.com/">Pelican</a>, which takes great advantage of <a rel="nofollow" href="https://www.python.org/">Python</a>.
+                        </address><!-- /#about -->
+
+                        <p>The theme is by <a rel="nofollow" href="https://www.smashingmagazine.com/2009/08/designing-a-html-5-layout-from-scratch/">Smashing Magazine</a>, thanks!</p>
+                </footer><!-- /#contentinfo -->
+
+        </body>
+</html>
