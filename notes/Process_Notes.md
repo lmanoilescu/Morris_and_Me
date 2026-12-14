@@ -105,7 +105,8 @@ I have vscode downloaded on my PC already, so I will be using vscode as my mediu
 		- I don't want a list of 1-12, I want to apply those numbers to some type of list that I do not yet now.
 	- I googled "for loops python" and just clicked the w3schools link, which feels official to me because it has popped every time, but i don't know if it's actually official
 		- https://www.w3schools.com/python/python_for_loops.asp
-	- For Loops: after reading the above link, I slapped this into vscode:![[Pasted image 20261209094645.png]]
+	- For Loops: after reading the above link, I slapped this into vscode:
+	- ![Image](images/Pasted%20image%2020261209094645.png)
 		- For every year in the range of 25-46, then for every month in the range of 1-13, I want it to download
 		- Year and month are variables, and the range is set to one number higher than what I want because of the way python works: it will go up to by not including the second number in the range
 - Step 3.3: figure out how to get the Morris website into my code/give it a URL
@@ -152,28 +153,28 @@ for year2 in range(1,10)
     print(url)
 - Step 3.5
 	- Step 3.5.2
-	- This didn't work: ![[Pasted image 20261209103439.png|660]]
+	- This didn't work: ![Image](images/Pasted%20image%2020261209103439.png|660)
 	- I changed to just use {year} for both times the year occurs, added colons which I forgot (editing Laura: the colons kicked my ass), and removed the 0 in 01, as python doesn't allow integers to begin with 0
 	- It worked!
-![[Pasted image 20261209103911.png]]
+![Image](images/Pasted%20image%2020261209103911.png)
 - Now to FINALLY fix single-digit months:
 	- My convoluted solution part two: add another loop, one for single and one for double digit months, which looks like this:
-![[Pasted image 20261209104437.png]]
+![Image](images/Pasted%20image%2020261209104437.png)
 	- AND IT WORKED!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ### Step 4: Getting Downloaded Files into My Folder
 - Considerations: how do I tell it where to download stuff to, and I also want to be able to name the files that I am downloading
 - Google how to download files from URL python
 - Solution:  https://realpython.com/python-download-file-from-url/  and using f-strings to name files, the way that I did to download files
-![[Pasted image 20261209111620.png]]
+![Image](images/Pasted%20image%2020261209111620.png)
 - IT WORKEEEEDDDDDDDDDDDDDDD
 - (note: this screenshot is from before I fixed a minor error of writing the correct decade, it originally gave an error but once I fixed it by setting my 1920s loop to begin from 1925 it worked)
 - Issue: the March 1927 issue is missing, so my code crashes whenever it gets to March 1927
 - Solution: a try-except: tells the code to TRY to do something, but if it can't then to output something else instead, in my case, a message telling me what issue did not download using the print() command
 - Now my sections look like this (note: this screenshot forgot the f in front of the except statement, I added the f before I actually ran it):
-![[Pasted image 20261209113111.png]]
+![Image](images/Pasted%20image%2020261209113111.png)
 - Minor issue: it skipped 1930 because I started from 1 and not 0, and I forgot to format the months correctly for the 1930s and 40s
 - After all the corrections, this is what my code looked like:
-![[Pasted image 20261209114129.png]]
+![Image](images/Pasted%20image%2020261209114129.png)
 - This worked! Everything except the missing issue was successfully downloaded!
 - It downloaded directly into my 5706 folder instead of my downloads folder because I forgot to set it up, but I just manually moved them over.
 - Time taken from the first line of code written to getting working code: 2 hours and 51 minutes
@@ -184,20 +185,20 @@ for year2 in range(1,10)
 - Preliminary thoughts: I want to split it into two sections, one for turning PDFs into images, and one for OCRing those images
 - Step 5.1: make a new script in my scripts folder called morris_image_conversion.py and populate it with my code
 - This is the base code that I'll be modifying
-![[Pasted image 20261209124933.png]]
+![Image](images/Pasted%20image%2020261209124933.png)
 - Step 5.1.1: Install pypdfium as instructed in the colab
 	- I had to do this by launching vscode as administrator, or else it wouldn't work
 - Step 5.1.2: I now want to loop through all the files that I downloaded in Step 4, turn all of the pages in each of those files into images using pdfium, then save those photos into my morris_images folder
 - I also used this step to rename the month from 01 to 1 to make things easier for the future
-- My code looks like this now:![[Pasted image 20261209131339.png]]
+- My code looks like this now:![Image](images/Pasted%20image%2020261209131339.png)
 - I ran this and it worked! It printed the name of every file that I got in Step 4.
 - Next, I want to load the documents using code from the colab:
 	- pdf = pdfium.PdfDocument(filename)
-- I ran into errors because of the missing March 1927 issue, so I added a try except just like the previous section, and now it looks like this![[Pasted image 20261209132148.png]]
+- I ran into errors because of the missing March 1927 issue, so I added a try except just like the previous section, and now it looks like this![Image](images/Pasted%20image%2020261209132148.png)
 - This worked without errors! It didn't do anything because all I asked it to do was call the files.
 - Now I want to loop through all the pages of each file, so I will use this code from the colab as a base
-- ![[Pasted image 20261209132415.png]]
-- This is what my full code now looks like, with comments explaining what I'm doing![[Pasted image 20261209133755.png]]
+- ![Image](images/Pasted%20image%2020261209132415.png)
+- This is what my full code now looks like, with comments explaining what I'm doing![Image](images/Pasted%20image%2020261209133755.png)
 - There were a lot of errors........
 - The issue: it was trying to save items to a folder that doesn't exist
 - There needs to be 251 folders because there are 251 magazine issues, and I don't want to do that by hand, so I used this tutorial: https://stackoverflow.com/questions/273192/how-do-i-create-a-directory-and-any-missing-parent-directories
@@ -206,15 +207,15 @@ for year2 in range(1,10)
 		- There's a second curly bracket after the word year, however Obsidian automatically makes everything italicized if I add it in due to the underscore after it so I have left it out.
 - Running that code made all the folders but the folders are empty
 - Step 5.2: Fix Everything
-- ![[Pasted image 20261209134532.png]]
+- ![Image](images/Pasted%20image%2020261209134532.png)
 - This troubleshooting process took a very long time and involved making many small, small changes. The solution, however, was very large. I forgot to pip install pillow............
-- After some more troubleshooting of small issues (removing slashes at weird spots), it finally worked, and this is what it looked like.![[Pasted image 20261209140014.png]]
+- After some more troubleshooting of small issues (removing slashes at weird spots), it finally worked, and this is what it looked like.![Image](images/Pasted%20image%2020261209140014.png)
 - It worked!
 - It took 24 minutes to convert all the PDFs into images.
 - I now have a file called morris_images that looks like this:
-![[Pasted image 20261209142507.png]]
+![Image](images/Pasted%20image%2020261209142507.png)
 - Inside these folders, it looks like this.
-![[Pasted image 20261209142527.png]]
+![Image](images/Pasted%20image%2020261209142527.png)
 ### Step 6: OCR the Images
 - I will be using the colab notebook as a base again
 - I created a new file in the scripts folder titled morris_ocr_script.py
@@ -222,11 +223,11 @@ for year2 in range(1,10)
 - I already made the folder I want the transcriptions to go in in the pre-step procedure, so instead of creating an output directory I just set the output directory to morris_ocr, the file I already created
 - The colab notebook looks at multiple files in the same folder, I want to look at all the files in all the folders, so I need to make another loop
 - This is what my code looks like, it is very similar to colab, the changes are: I didn't have to make a directory because I already have one, I made a loop because I have multiple folders, and I used the pynative website (https://pynative.com/python-glob/) to globglob sort instead of the colab sorting because my files are named differently. I also changed the names of variables to something that made more sense to me.
-- It ran correctly and told me how many pages are in each issue. I double checked some of these results just to make sure it was correct, and it was. ![[Pasted image 20261209165712.png]]
+- It ran correctly and told me how many pages are in each issue. I double checked some of these results just to make sure it was correct, and it was. ![Image](images/Pasted%20image%2020261209165712.png)
 - Now I have to actually OCR the images.
-- Using the colab as a base, this is what my code looks like:![[Pasted image 20261209171850.png]]
+- Using the colab as a base, this is what my code looks like:![Image](images/Pasted%20image%2020261209171850.png)
 - Pros: It worked!
-- Cons: ![[Pasted image 20261212192108.png]]
+- Cons: ![Image](images/Pasted%20image%2020261212192108.png)
 - IT IS SO SLOW. SO SO SLOW.
 - The first page took 10 minutes to OCR, the next few pages took around 7 minutes each. On the eighth page of the first volume, it ran for about 30 minutes and without doing anything so I just killed the program.
 - I tried to put all my code in a colab, which was able to actually OCR stuff (it wasn't as slow), but it still took around 90 minutes to OCR one issue of the magazine.
@@ -260,9 +261,9 @@ for year2 in range(1,10)
 		- this created a file called test2_morris_data, which would be the output location for what I did
 	- Then, to do something with my data, you need to train topics, so I entered this: bin\mallet train-topics  --input test2_morris_data
 		- This used the output folder than I created in the previous step as my input to train topics
-	- It looked like this![[Pasted image 20261210100212.png]]
+	- It looked like this![Image](images/Pasted%20image%2020261210100212.png)
 	- I then entered this command from the tutorial, replacing filenames with my filenames: bin\mallet train-topics  --input test2_morris_data --num-topics 20 --output-state topic-state.gz --output-topic-keys test2_morris_output_file.txt --output-doc-topics tutorial_compostion.txt
-	- This is what my directory now looks like:![[Pasted image 20261210100414.png]]
+	- This is what my directory now looks like:![Image](images/Pasted%20image%2020261210100414.png)
 	- Step 7.4: do something with the data
 		- For transparency, everything from this point onwards is done after the end-of-term meeting at Irene's, including all of the other files on this website.
 		- Now that I understood how to use mallet, I want to put all of my data in.
@@ -271,8 +272,8 @@ for year2 in range(1,10)
 		- This made a new file in my directory called morris_output
 		- Then I entered this command, based on the tutorial: bin\mallet train-topics --input morris_output --num-topics 20 --optimize-interval 20 --output-state topic-state.gz --output-topic-keys morris_data_file.txt --output-doc-topics morris_data_composition.txt
 			- This opens my morris_output file, trains mallet to find 20 topics, outputs every word in my corpus into a compressed .gz file, outputs a text document showing me what the top key words are for each topic, and then outputs a text file indicating the breakdown, by percentage, of each topic; the optimize-interval is just to get better topics
-		- The results of this still seemed somewhat gibberish-y, so I found an online mallet article which mentioned that I can use num-iterations to do more iterations which will create better results, and the default is 1000. I re-entered the same command as above but I added --num-iterations 2000 this time, and it looked like this:![[Pasted image 20261212140701.png]]
-		- It also gave me a spreadsheet that looked like this, showing the weight of each topic.![[Pasted image 20261212140537.png]]
+		- The results of this still seemed somewhat gibberish-y, so I found an online mallet article which mentioned that I can use num-iterations to do more iterations which will create better results, and the default is 1000. I re-entered the same command as above but I added --num-iterations 2000 this time, and it looked like this:![Image](images/Pasted%20image%2020261212140701.png)
+		- It also gave me a spreadsheet that looked like this, showing the weight of each topic.![Image](images/Pasted%20image%2020261212140537.png)
 		- These results were still somewhat gibberish-y to me, and I want to filter out certain words because it doesn't yet feel like the results are helpful, although it is better than previous iterations.
 		- Ultimately, due to difficulty with interpreting mallet results, I decided to switch tools.
 
@@ -283,13 +284,13 @@ for year2 in range(1,10)
 - Issue: thinking about what words I want to filter out, and Morris is a hard one
 	- Morris is the name of the magazine but also a car company, and I don't think any search of the word Morris will be representative because the name of the magazine will appear too much, although it does feel bad to filter out because it is almost certainly the most discussed car company.
 - Note: it would be quite interesting to model these results with a magazine like Autocar, which covers a wide period of time. Our range here is 1925-1945, but the first big "boon" in car development and accessibility comes with the First World War, so Morris Owner doesn't cover that period. Autocar began in 1896, two years after the invention of the motorcar (or, the first internal combustion engined motorcar), and covers a wider breadth and more periods of intense innovation.
-- Now that I've renamed everything, I uploaded all 21 issues to Voyant, and it popped up with this.![[Pasted image 20261212141759.png]]
+- Now that I've renamed everything, I uploaded all 21 issues to Voyant, and it popped up with this.![Image](images/Pasted%20image%2020261212141759.png)
 - Why wasn't I using this the whole time...
 - I now want to remove certain words. The stoplist was set to auto, so I kept that auto and edited it to add some of my own stop words:
 	- morris, archive, png, image, january, owner, contd, text, td, tr, time, div, side, make, course, used, just, image_1, quite, way, day, left, right, like, years, use, mr, said, end, year, hand, run, running, far, days, place, necessary, know, th, say, number, round, case, high, possible, fact, near, point, seen, away, taken, having, position, matter, present, set, come, half, recently, second, head, means, known, align, order, times, think, hill, open, main, let, given, ago, image_2, months, hour, shall, came, really, center
 	- I found these words by going to the "Terms" tab on the top left, and browsing through the top terms, filtering out anything that I thought wasn't a representative or significant word within the top 200~ or so words
-	- After filtering, this was the result:![[Pasted image 20261212195230.png]]
-	- This was another random generation of those terms which I prefer because there are more horizontal words, and I also really liked the placement of man right above the word motorists in the top middle.![[Pasted image 20261212150624.png]]
+	- After filtering, this was the result:![Image](images/Pasted%20image%2020261212195230.png)
+	- This was another random generation of those terms which I prefer because there are more horizontal words, and I also really liked the placement of man right above the word motorists in the top middle.![Image](images/Pasted%20image%2020261212150624.png)
 - Now my data is set!
 ### Step 10: Making a Website with Pelican
 - After I completed all of my writing, I set out to use Pelican to turn my github repository into a website, following this link: https://docs.getpelican.com/en/latest/install.html
@@ -302,22 +303,22 @@ for year2 in range(1,10)
 - Did some troubleshooting with my partner. After trying to download pelican in command prompt, Windows powershell, and vscode, pelican never downloaded.
 	- I looked in my scripts folder for python, and pelican wasn't there, but whenever I tried to download pelican, it said it already existed.
 - Man.
-![[Pasted image 20261213210600.png]]
+![Image](images/Pasted%20image%2020261213210600.png)
 (not my image)
 - I asked my partner to try it on his Windows PC, and all the steps just successfully worked. I'm not sure why they don't work on mine. This is what happens when I run pelican-quick-start
-- ![[Pasted image 20261213212240.png]]
-- When I pip install pelican[markdown], however, it says everything is already installed. I don't know what to do at this point.![[Pasted image 20261213212332.png]]
+- ![Image](images/Pasted%20image%2020261213212240.png)
+- When I pip install pelican[markdown], however, it says everything is already installed. I don't know what to do at this point.![Image](images/Pasted%20image%2020261213212332.png)
 - I did pip uninstall pelican and then entered this command: python -m pip install "pelican[markdown]"
 	- It told me everything was already installed. What.
 - I did that exact command but did python -m pip uninstall "pelican[markdown]" then did the install command again, and it finally installed.
-- I did pelican-quickstart again and it didn't work. This EXACT process worked on my partner's PC.![[Pasted image 20261213213003.png]]
-- This is what pelican-quickstart looks like for him:![[Pasted image 20261213213403.png]]
+- I did pelican-quickstart again and it didn't work. This EXACT process worked on my partner's PC.![Image](images/Pasted%20image%2020261213213003.png)
+- This is what pelican-quickstart looks like for him:![Image](images/Pasted%20image%2020261213213403.png)
 - I am going to install the newest version of python because I have 3.11 and 3.15 is out. 
 	- Oh my god 3.11 won't uninstall. If I press uninstall in the Windows add/remove programs it just does nothing.
 - Typing python --version tells me my python is 3.11 even though I've downloaded 3.15, but typing py --version tells me 3.15. So, everywhere it tells me to type python, I will type py instead, such as: py -m pip install "pelican[markdown]"
 - It worked!
 - I kept following the instructions from this: https://docs.getpelican.com/en/latest/quickstart.html
-- My website now looks like this:![[Pasted image 20261213214817.png]]
+- My website now looks like this:![Image](images/Pasted%20image%2020261213214817.png)
 ## What Next?
 - This project has transformed from an in-depth analysis of the Morris Owner magazine data into something more of a tutorial on how to perform your own analysis using the tools that I did, with some of my analysis at the end. A bit of a hybrid--50% tutorial, 50% analysis.
 - Although I doubt anyone who does not personally know me will ever read this, I think that a lot of what I did here could be valuable and useful to other people, and so each section is written with an assumption that the reader does not know how to use the tools that I am discussing, and that they are interested in doing their own digital history, working with the same corpus that I am, or doing motorsport history.
